@@ -249,4 +249,256 @@
 		</modExtensions>
 	</ThingDef>
 
+	<!-- ================================================================
+	     Voidling Arsenal — VOID-A2 / H2 Juggernaut Siege Armor Set
+	     Tier: Marine < VOID Juggernaut < Cataphract (25/54 body, 20/44 helmet)
+	     Industrial constraints (Move -0.40, NV 0.50, WornBulk 16, Work -10%),
+	     full hermetic sealing & heavy suppression resistance (-35% full set)
+	     ================================================================ -->
+
+	<ThingDef ParentName="ArmorMachineableBase">
+		<defName>Voidling_Apparel_JuggernautArmor</defName>
+		<label>VOID-A2 Juggernaut armor</label>
+		<description>Ultra-heavy VOID industrial siege armor engineered to bridge frontline Marine armor and Cataphract plates. Built with thick riveted olive-drab composite glacis plates, oversized multi-layer hazard-striped pauldrons, and a bulky quad-exhaust dorsal servo-pack. Its sheer bulk slows movement and fine work, yet delivers formidable ballistic protection, hermetic sealing, and stalwart resistance against enemy suppression.</description>
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<researchPrerequisites Inherit="False">
+				<li>PoweredArmor</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>9</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="False">
+				<li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/VOID_JuggernautArmor/Icon</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.20</drawSize>
+		</graphicData>
+		<uiIconScale>1.05</uiIconScale>
+		<generateCommonality>0.25</generateCommonality>
+		<tradeTags>
+			<li>HiTechArmor</li>
+			<li>Armor</li>
+			<li>DMS_Armor</li>
+		</tradeTags>
+		<thingCategories>
+			<li>ApparelArmor</li>
+		</thingCategories>
+		<statBases>
+			<WorkToMake>72000</WorkToMake>
+			<MaxHitPoints>560</MaxHitPoints>
+			<Mass>68</Mass>
+			<Bulk>100</Bulk>
+			<WornBulk>16</WornBulk>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>25</ArmorRating_Sharp>
+			<ArmorRating_Blunt>54</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.60</ArmorRating_Heat>
+			<ArmorRating_Electric>0.45</ArmorRating_Electric>
+			<Insulation_Cold>72</Insulation_Cold>
+			<Insulation_Heat>12</Insulation_Heat>
+			<EquipDelay>16</EquipDelay>
+		</statBases>
+		<costList>
+			<Plasteel>150</Plasteel>
+			<Tungsteel>100</Tungsteel>
+			<Uranium>35</Uranium>
+			<Polyester>40</Polyester>
+			<ComponentStamped>10</ComponentStamped>
+			<ComponentSpacer>5</ComponentSpacer>
+		</costList>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.40</MoveSpeed>
+			<WorkSpeedGlobal>-0.10</WorkSpeedGlobal>
+			<CarryWeight>96</CarryWeight>
+			<CarryBulk>16</CarryBulk>
+			<ShootingAccuracyPawn>0.10</ShootingAccuracyPawn>
+			<Suppressability>-0.25</Suppressability>
+			<ToxicEnvironmentResistance>0.50</ToxicEnvironmentResistance>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.33</VacuumResistance>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Hands</li>
+				<li>Legs</li>
+				<li>Feet</li>
+			</bodyPartGroups>
+			<renderNodeProperties>
+				<li>
+					<nodeClass>DMS.PawnRenderNode_ApparelUniform</nodeClass>
+					<workerClass>DMS.PawnRenderNodeWorker_ApparelUniform_Body</workerClass>
+					<parentTagDef>ApparelBody</parentTagDef>
+					<texPath>Things/Apparel/VOID_JuggernautArmor/Apparel</texPath>
+					<baseLayer>30</baseLayer>
+				</li>
+			</renderNodeProperties>
+			<blocksAddedPartWoundGraphics>true</blocksAddedPartWoundGraphics>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+				<li>Spacefarer</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>DMS_HeavyArmor</li>
+				<li>SpacerMilitary</li>
+			</tags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+			<soundWear>Wear_PowerArmor</soundWear>
+			<soundRemove>Remove_PowerArmor</soundRemove>
+		</apparel>
+		<comps>
+			<li Class="CompProperties_Biocodable" />
+		</comps>
+		<modExtensions>
+			<li Class="CombatExtended.PartialArmorExt">
+				<stats>
+					<li>
+						<ArmorRating_Sharp>0.78</ArmorRating_Sharp>
+						<parts>
+							<li>Neck</li>
+							<li>Hand</li>
+							<li>Foot</li>
+						</parts>
+					</li>
+					<li>
+						<ArmorRating_Blunt>0.78</ArmorRating_Blunt>
+						<parts>
+							<li>Neck</li>
+							<li>Hand</li>
+							<li>Foot</li>
+						</parts>
+					</li>
+				</stats>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="ArmorHelmetMakeableBase">
+		<defName>Voidling_Apparel_JuggernautHelmet</defName>
+		<label>VOID-H2 Juggernaut helmet</label>
+		<description>Heavy riveted VOID siege helmet armored with a sloped brow blast-plate, deeply recessed narrow amber visor slit, bolted tungsteel mandible, and dual cheek respirator filters. Its restricted slit visor trades some night-vision and aiming clarity for superior frontal blast protection, full hermetic sealing, and steady nerve under heavy fire.</description>
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<researchPrerequisites Inherit="False">
+				<li>PoweredArmor</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>9</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="False">
+				<li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/VOID_JuggernautHelmet/Icon</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<uiIconScale>1.15</uiIconScale>
+		<generateCommonality>0.25</generateCommonality>
+		<tradeTags>
+			<li>HiTechArmor</li>
+			<li>Armor</li>
+			<li>DMS_Armor</li>
+		</tradeTags>
+		<thingCategories>
+			<li>ApparelArmor</li>
+		</thingCategories>
+		<statBases>
+			<WorkToMake>24000</WorkToMake>
+			<MaxHitPoints>250</MaxHitPoints>
+			<Mass>5.8</Mass>
+			<Bulk>6</Bulk>
+			<WornBulk>1.5</WornBulk>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>20</ArmorRating_Sharp>
+			<ArmorRating_Blunt>44</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.60</ArmorRating_Heat>
+			<ArmorRating_Electric>0.45</ArmorRating_Electric>
+			<NightVisionEfficiency_Apparel>0.50</NightVisionEfficiency_Apparel>
+			<Insulation_Cold>5</Insulation_Cold>
+			<Insulation_Heat>3</Insulation_Heat>
+			<EquipDelay>4.5</EquipDelay>
+		</statBases>
+		<costList>
+			<Plasteel>45</Plasteel>
+			<Tungsteel>40</Tungsteel>
+			<Polyester>25</Polyester>
+			<ComponentStamped>4</ComponentStamped>
+			<ComponentSpacer>2</ComponentSpacer>
+		</costList>
+		<equippedStatOffsets>
+			<AimingAccuracy>0.10</AimingAccuracy>
+			<Suppressability>-0.10</Suppressability>
+			<SmokeSensitivity>-1</SmokeSensitivity>
+			<ToxicEnvironmentResistance>0.50</ToxicEnvironmentResistance>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.1</SlaveSuppressionOffset>
+			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.67</VacuumResistance>
+		</equippedStatOffsets>
+		<apparel>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/VOID_JuggernautHelmet/Apparel</wornGraphicPath>
+			<renderSkipFlags>
+				<li>Hair</li>
+				<li>Beard</li>
+				<li>Eyes</li>
+			</renderSkipFlags>
+			<immuneToToxGasExposure>true</immuneToToxGasExposure>
+			<layers>
+				<li>Overhead</li>
+				<li>OnHead</li>
+				<li>StrappedHead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+				<li>Spacefarer</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>DMS_HeavyArmor</li>
+				<li>SpacerMilitary</li>
+			</tags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+		</apparel>
+		<comps>
+			<li Class="CompProperties_Biocodable" />
+		</comps>
+		<modExtensions>
+			<li Class="CombatExtended.PartialArmorExt">
+				<stats>
+					<li>
+						<ArmorRating_Sharp>0.82</ArmorRating_Sharp>
+						<parts>
+							<li>Eye</li>
+							<li>Nose</li>
+						</parts>
+					</li>
+					<li>
+						<ArmorRating_Blunt>0.82</ArmorRating_Blunt>
+						<parts>
+							<li>Eye</li>
+							<li>Nose</li>
+						</parts>
+					</li>
+				</stats>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
 </Defs>
