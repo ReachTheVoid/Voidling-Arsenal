@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Voidling Arsenal — VOID Heavy Collection</name>
+	<author>Voidling</author>
+	<packageId>voidling.arsenal.w01w19</packageId>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>A complete industrial-military VOID arsenal designed for Combat Extended and The Dead Man's Switch: 18 high-resolution 512x512 man-portable weapons (from .50 AE heavy pistol and 10mm PDW to 20mm/30mm anti-materiel cannons and 12mm railguns) plus 4 manned heavy emplacements (40x102mm Shredder shotgun cannon, 30x173mm Rampart autocannon, 2x2 40x365mm Bofors Aegis-40, and 2x2 5-tube SPG-9 Salvo-5 rocket pod).
+
+All weapons and emplacements are balanced directly against Combat Extended and DMS curves, feature full CE fire modes (Auto / Burst / Semi), bipods, optics, night-vision / stealth stats, and unlock through Precision Rifling + Military Equipment (plus Heavy Turrets for emplacements).</description>
+	<modDependencies>
+		<li>
+			<packageId>Aoba.DeadManSwitch.Core</packageId>
+			<displayName>The Dead Man's Switch</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3819799478</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>Aoba.DeadManSwitch.MobileDragoon</packageId>
+			<displayName>The Dead Man's Switch - MobileDragoon</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3377130226</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>CETeam.CombatExtended</packageId>
+			<displayName>Combat Extended</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Aoba.DeadManSwitch.Core</li>
+		<li>Aoba.DeadManSwitch.MobileDragoon</li>
+		<li>CETeam.CombatExtended</li>
+	</loadAfter>
+</ModMetaData>

@@ -1,0 +1,1891 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W01_Bastion</defName>
+		<label>VOID-50 Bastion</label>
+		<description>Heavy .50 BMG battle rifle built around a tungsten-reinforced barrel, three-chamber muzzle brake, vertical foregrip, and armored optic. Engineered to dominate mid-to-long-range firefights.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W01_NB_HeavyTacticalRifle</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.60,1.60)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>0.95</uiIconScale>
+		<equippedDistanceOffset>0.08</equippedDistanceOffset>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>45000</WorkToMake>
+			<Mass>6.4</Mass>
+			<Bulk>12.8</Bulk>
+			<SightsEfficiency>1.45</SightsEfficiency>
+			<ShotSpread>0.07</ShotSpread>
+			<SwayFactor>1.85</SwayFactor>
+			<RangedWeapon_Cooldown>0.55</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.2</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>70</Steel>
+			<Tungsteel>40</Tungsteel>
+			<ComponentStamped>6</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.55</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_50BMG_FMJ</defaultProjectile>
+				<burstShotCount>3</burstShotCount>
+				<ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+				<warmupTime>1.15</warmupTime>
+				<range>64</range>
+				<soundCast>Shot_CE_BattleRifle</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>12</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>15</magazineSize>
+				<reloadTime>4.2</reloadTime>
+				<ammoSet>AmmoSet_50BMG</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aimedBurstShotCount>2</aimedBurstShotCount>
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>CE_AI_AR</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>1.95</cooldownTime>
+				<chanceFactor>1.5</chanceFactor>
+				<armorPenetrationBlunt>1.45</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>1.85</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>1.2</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>1.9</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>1.45</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W02_Sledge</defName>
+		<label>VOID-M84 Sledge</label>
+		<description>Squad support light machine gun chambered in .338 Norma Magnum and fed from a 75-round armored box. Equipped with a reflex optic, heavy bipod, and dual-port brake for sustained suppressive fire.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W02_NB_HeavyCaliberLMG</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.80,1.80)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>0.85</uiIconScale>
+		<equippedDistanceOffset>0.12</equippedDistanceOffset>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>44000</WorkToMake>
+			<Mass>8.6</Mass>
+			<Bulk>14.8</Bulk>
+			<SightsEfficiency>1.2</SightsEfficiency>
+			<ShotSpread>0.05</ShotSpread>
+			<SwayFactor>1.32</SwayFactor>
+			<RangedWeapon_Cooldown>0.46</RangedWeapon_Cooldown>
+		</statBases>
+		<costList>
+			<Steel>80</Steel>
+			<Tungsteel>35</Tungsteel>
+			<ComponentStamped>6</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.28</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_338Norma_FMJ</defaultProjectile>
+				<burstShotCount>10</burstShotCount>
+				<ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+				<warmupTime>1.2</warmupTime>
+				<range>75</range>
+				<soundCast>DMS_MachineGunLight_Shot</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>12</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>75</magazineSize>
+				<reloadTime>5.5</reloadTime>
+				<ammoSet>AmmoSet_338Norma</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aimedBurstShotCount>5</aimedBurstShotCount>
+				<aiAimMode>SuppressFire</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>Bipod_LMG</li>
+			<li>CE_AI_Suppressive</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>12</power>
+				<cooldownTime>2.25</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>2.1</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>2.1</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>1.6</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>12</power>
+				<cooldownTime>2.15</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>2.1</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W03_Longbow</defName>
+		<label>VOID-145 Longbow</label>
+		<description>High-precision 14.5x114mm anti-materiel rifle featuring a long-range laser rangefinding scope, rear monopod, three-chamber muzzle brake, and heavy ATR bipod for extreme-distance engagements.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W03_NB_HeavyAntiMaterielSniper</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.95,1.95)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>0.80</uiIconScale>
+		<equippedDistanceOffset>0.15</equippedDistanceOffset>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>62000</WorkToMake>
+			<Mass>12.8</Mass>
+			<Bulk>16.5</Bulk>
+			<SightsEfficiency>3.3</SightsEfficiency>
+			<ShotSpread>0.018</ShotSpread>
+			<SwayFactor>1.65</SwayFactor>
+			<RangedWeapon_Cooldown>1.25</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.35</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>90</Steel>
+			<Tungsteel>55</Tungsteel>
+			<ComponentStamped>8</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>10</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.35</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_145x114mm_FMJ</defaultProjectile>
+				<burstShotCount>1</burstShotCount>
+				<warmupTime>3.15</warmupTime>
+				<range>96</range>
+				<soundCast>DMS_SniperRifle_Shot</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>14</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>8</magazineSize>
+				<reloadTime>4.8</reloadTime>
+				<ammoSet>AmmoSet_145x114mm</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>Bipod_ATR</li>
+			<li>CE_AI_SR</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2.35</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>2.4</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.15</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>1.85</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2.25</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>2.4</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W04_Juggernaut</defName>
+		<label>VOID-K145 Juggernaut</label>
+		<description>Man-portable 14.5x114mm heavy machine gun equipped with an armored optic cage, hydraulic recoil dampers, and a 100-round ammo box. Built to tear through light armor and mechanoids in sustained bursts.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W04_NB_ManPortableHMG</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.95,1.95)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>0.80</uiIconScale>
+		<equippedDistanceOffset>0.15</equippedDistanceOffset>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>68000</WorkToMake>
+			<Mass>15.5</Mass>
+			<Bulk>24.5</Bulk>
+			<SightsEfficiency>1.4</SightsEfficiency>
+			<ShotSpread>0.04</ShotSpread>
+			<SwayFactor>2.15</SwayFactor>
+			<RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.2</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>110</Steel>
+			<Tungsteel>65</Tungsteel>
+			<ComponentStamped>9</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>10</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.35</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_145x114mm_FMJ</defaultProjectile>
+				<burstShotCount>8</burstShotCount>
+				<ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+				<warmupTime>1.4</warmupTime>
+				<range>78</range>
+				<soundCast>DMS_MachineGunHeavy_Shot</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>16</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>100</magazineSize>
+				<reloadTime>6.8</reloadTime>
+				<ammoSet>AmmoSet_145x114mm</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aimedBurstShotCount>4</aimedBurstShotCount>
+				<aiAimMode>SuppressFire</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>Bipod_LMG</li>
+			<li>CE_AI_Suppressive</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.75</cooldownTime>
+				<chanceFactor>0.9</chanceFactor>
+				<armorPenetrationBlunt>3.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>2.45</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>2.8</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.65</cooldownTime>
+				<chanceFactor>1.3</chanceFactor>
+				<armorPenetrationBlunt>3.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W20_BatteringRam</defName>
+		<label>VOID-KS23 Battering Ram</label>
+		<description>Heavy 23x75mmR assault shotgun fed from a 12-round armored drum magazine. Features a holographic sight, hydraulic skeleton stock, and toothed breacher choke built for brutal room-clearing.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W20_NB_BreachingShotgun23mm</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.45,1.45)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Shotgun</soundInteract>
+		<uiIconScale>1.0</uiIconScale>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>42000</WorkToMake>
+			<Mass>5.8</Mass>
+			<Bulk>12.4</Bulk>
+			<SightsEfficiency>1.25</SightsEfficiency>
+			<ShotSpread>0.14</ShotSpread>
+			<SwayFactor>1.32</SwayFactor>
+			<RangedWeapon_Cooldown>0.68</RangedWeapon_Cooldown>
+		</statBases>
+		<costList>
+			<Steel>65</Steel>
+			<Tungsteel>30</Tungsteel>
+			<ComponentStamped>5</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.35</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_23x75mmR_Buck</defaultProjectile>
+				<burstShotCount>2</burstShotCount>
+				<ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+				<warmupTime>0.55</warmupTime>
+				<range>20</range>
+				<soundCast>Shot_Shotgun_NoRack</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>12</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>12</magazineSize>
+				<reloadTime>4.4</reloadTime>
+				<ammoSet>AmmoSet_23x75mmR</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aimedBurstShotCount>2</aimedBurstShotCount>
+				<aiAimMode>Snapshot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>CE_AI_AssaultWeapon</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>1.75</cooldownTime>
+				<chanceFactor>1.5</chanceFactor>
+				<armorPenetrationBlunt>1.15</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>1.7</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>0.95</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>1.7</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>1.35</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W21_Valkyrie</defName>
+		<label>VOID-RG12 Valkyrie</label>
+		<description>Compact bullpup electromagnetic railgun firing 12mm hypersonic sabot darts. Agile bullpup geometry and twin cyan accelerator coils deliver near-zero recoil and devastating armor penetration.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W21_NB_BullpupRailgun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.45,1.45)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_ChargeRifle</soundInteract>
+		<uiIconScale>1.0</uiIconScale>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>66000</WorkToMake>
+			<Mass>5.8</Mass>
+			<Bulk>11</Bulk>
+			<SightsEfficiency>1.55</SightsEfficiency>
+			<ShotSpread>0.02</ShotSpread>
+			<SwayFactor>1.2</SwayFactor>
+			<RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.35</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>45</Steel>
+			<Tungsteel>45</Tungsteel>
+			<Plasteel>30</Plasteel>
+			<ComponentStamped>6</ComponentStamped>
+			<ComponentSpacer>3</ComponentSpacer>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>11</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.1</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_12mmRailgun_Sabot</defaultProjectile>
+				<burstShotCount>1</burstShotCount>
+				<warmupTime>1.55</warmupTime>
+				<range>84</range>
+				<soundCast>Shot_ChargeRifle</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>10</magazineSize>
+				<reloadTime>4.5</reloadTime>
+				<ammoSet>AmmoSet_12mmRailgun</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>CE_AI_SR</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>1.95</cooldownTime>
+				<chanceFactor>1.5</chanceFactor>
+				<armorPenetrationBlunt>1.45</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>1.85</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>1.2</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>1.9</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>1.45</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W22_Barrage</defName>
+		<label>VOID-MGL40 Barrage</label>
+		<description>Six-shot 40x46mm rotary grenade launcher fitted with a reflex sight and recoil-damped stock. Capable of rapid follow-up bursts with HE, EMP, or smoke grenades to saturate fortified positions.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W22_NB_RotaryGrenadeLauncher40mm</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.35,1.35)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>1.05</uiIconScale>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>48000</WorkToMake>
+			<Mass>6.2</Mass>
+			<Bulk>12.6</Bulk>
+			<SightsEfficiency>1.25</SightsEfficiency>
+			<ShotSpread>0.14</ShotSpread>
+			<SwayFactor>1.35</SwayFactor>
+			<RangedWeapon_Cooldown>1.1</RangedWeapon_Cooldown>
+		</statBases>
+		<costList>
+			<Steel>70</Steel>
+			<Tungsteel>30</Tungsteel>
+			<ComponentStamped>6</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.45</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_40x46mmGrenade_HE</defaultProjectile>
+				<burstShotCount>2</burstShotCount>
+				<ticksBetweenBurstShots>14</ticksBetweenBurstShots>
+				<warmupTime>1.45</warmupTime>
+				<minRange>4.9</minRange>
+				<range>46</range>
+				<soundCast>Shot_IncendiaryLauncher</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>6</magazineSize>
+				<reloadTime>0.9</reloadTime>
+				<reloadOneAtATime>true</reloadOneAtATime>
+				<ammoSet>AmmoSet_40x46mmGrenade</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aimedBurstShotCount>2</aimedBurstShotCount>
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>CE_AI_AOE</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>1.95</cooldownTime>
+				<chanceFactor>1.5</chanceFactor>
+				<armorPenetrationBlunt>1.45</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>1.85</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>1.2</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>1.9</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>1.45</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W23_Sentinel</defName>
+		<label>VOID-127 Sentinel</label>
+		<description>Compact 12.7x108mm anti-materiel designated marksman rifle. Quicker to aim and handle than full-length anti-materiel rifles thanks to its fluted mid-length barrel, hydraulic buffer, and quick-deploy DMR bipod.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W23_NB_AutocannonSniper25mm</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.60,1.60)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>0.95</uiIconScale>
+		<equippedDistanceOffset>0.08</equippedDistanceOffset>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>54000</WorkToMake>
+			<Mass>9.6</Mass>
+			<Bulk>13.5</Bulk>
+			<SightsEfficiency>2.85</SightsEfficiency>
+			<ShotSpread>0.025</ShotSpread>
+			<SwayFactor>1.55</SwayFactor>
+			<RangedWeapon_Cooldown>1.05</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.3</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>80</Steel>
+			<Tungsteel>45</Tungsteel>
+			<ComponentStamped>7</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>9</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.2</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_127x108mm_FMJ</defaultProjectile>
+				<burstShotCount>1</burstShotCount>
+				<warmupTime>2.15</warmupTime>
+				<range>88</range>
+				<soundCast>DMS_SniperRifle_Shot</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>13</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>8</magazineSize>
+				<reloadTime>4.4</reloadTime>
+				<ammoSet>AmmoSet_127x108mm</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>Bipod_DMR</li>
+			<li>CE_AI_SR</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2.35</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>2.4</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.15</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>1.85</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2.25</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>2.4</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W24_Gungnir</defName>
+		<label>VOID-20 Gungnir</label>
+		<description>Long-barreled 20x102mm NATO anti-materiel rifle-cannon with hydraulic recoil buffer, 5-round shell magazine, and heavy AMR bipod. Built to punch straight through heavy turrets and centipedes.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W24_NB_AutocannonSniper25mm_V2</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.95,1.95)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>0.80</uiIconScale>
+		<equippedDistanceOffset>0.15</equippedDistanceOffset>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>72000</WorkToMake>
+			<Mass>18.5</Mass>
+			<Bulk>21</Bulk>
+			<SightsEfficiency>3.2</SightsEfficiency>
+			<ShotSpread>0.018</ShotSpread>
+			<SwayFactor>1.95</SwayFactor>
+			<RangedWeapon_Cooldown>1.45</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.35</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>95</Steel>
+			<Tungsteel>70</Tungsteel>
+			<ComponentStamped>10</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>10</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.65</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_20x102mmNATO_AP</defaultProjectile>
+				<burstShotCount>1</burstShotCount>
+				<warmupTime>3.1</warmupTime>
+				<range>96</range>
+				<soundCast>DMS_Shot_Bushmaster</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>16</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>5</magazineSize>
+				<reloadTime>5</reloadTime>
+				<ammoSet>AmmoSet_20x102mmNATO</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>Bipod_AMR</li>
+			<li>CE_AI_SR</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.75</cooldownTime>
+				<chanceFactor>0.9</chanceFactor>
+				<armorPenetrationBlunt>3.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>2.45</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>2.8</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.65</cooldownTime>
+				<chanceFactor>1.3</chanceFactor>
+				<armorPenetrationBlunt>3.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W25_Basilisk</defName>
+		<label>VOID-30 Basilisk</label>
+		<description>Ultra-low-profile bullpup 30x173mm NATO precision autocannon inspired by man-portable anti-armor cannons. Heavy hydraulically collared barrel, low-slung thermal optic, and ATR bipod pack artillery-grade firepower into a sniper silhouette.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W25_NB_BullpupAutocannon30mm</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(2.15,2.15)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>0.72</uiIconScale>
+		<equippedDistanceOffset>0.20</equippedDistanceOffset>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>88000</WorkToMake>
+			<Mass>34</Mass>
+			<Bulk>32</Bulk>
+			<SightsEfficiency>3.35</SightsEfficiency>
+			<ShotSpread>0.012</ShotSpread>
+			<SwayFactor>2.45</SwayFactor>
+			<RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.55</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>110</Steel>
+			<Tungsteel>90</Tungsteel>
+			<Plasteel>35</Plasteel>
+			<ComponentStamped>12</ComponentStamped>
+			<ComponentSpacer>2</ComponentSpacer>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>12</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.95</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_30x173mmNATO_AP</defaultProjectile>
+				<burstShotCount>1</burstShotCount>
+				<warmupTime>3.5</warmupTime>
+				<range>98</range>
+				<soundCast>DMS_Shot_Bushmaster</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>18</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>5</magazineSize>
+				<reloadTime>5.8</reloadTime>
+				<ammoSet>AmmoSet_30x173mmNATO</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>Bipod_ATR</li>
+			<li>CE_AI_SR</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.75</cooldownTime>
+				<chanceFactor>0.9</chanceFactor>
+				<armorPenetrationBlunt>3.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>2.45</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>2.8</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.65</cooldownTime>
+				<chanceFactor>1.3</chanceFactor>
+				<armorPenetrationBlunt>3.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W26_Caliber</defName>
+		<label>VOID-50 Caliber</label>
+		<description>Heavy .50 AE tactical pistol fitted with a massive ported compensator, micro reflex sight, under-barrel laser module, and extended 12-round magazine. Formidable one-handed stopping power.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W26_NB_HeavyTacticalPistol</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(0.85,0.85)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Autopistol</soundInteract>
+		<uiIconScale>1.35</uiIconScale>
+		<weaponClasses>
+			<li>RangedLight</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>24000</WorkToMake>
+			<Mass>2.2</Mass>
+			<Bulk>4.1</Bulk>
+			<SightsEfficiency>1.15</SightsEfficiency>
+			<ShotSpread>0.14</ShotSpread>
+			<SwayFactor>1.38</SwayFactor>
+			<RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.15</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>40</Steel>
+			<Tungsteel>15</Tungsteel>
+			<ComponentStamped>3</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>6</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.45</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_50AE_FMJ</defaultProjectile>
+				<burstShotCount>1</burstShotCount>
+				<warmupTime>0.35</warmupTime>
+				<range>18</range>
+				<soundCast>DMS_Pistol_Shot</soundCast>
+				<soundCastTail>GunTail_Light</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>12</magazineSize>
+				<reloadTime>2.4</reloadTime>
+				<ammoSet>AmmoSet_50AE</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>Snapshot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>CE_OneHandedWeapon</li>
+			<li>CE_Sidearm</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>grip</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>6</power>
+				<cooldownTime>1.48</cooldownTime>
+				<chanceFactor>1.5</chanceFactor>
+				<armorPenetrationBlunt>0.55</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Grip</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>6</power>
+				<cooldownTime>1.48</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>0.55</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>6</power>
+				<cooldownTime>1.48</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>0.55</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W27_Aegis</defName>
+		<label>VOID-10 Aegis</label>
+		<description>Armored urban personal defense weapon chambered in 10mm Auto with a collapsing stock, holographic sight, angled foregrip, and vented muzzle brake. Compact, snappy, and highly controllable in 5-round bursts.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W27_NB_HeavyArmoredPDW</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.15,1.15)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_SMG</soundInteract>
+		<uiIconScale>1.15</uiIconScale>
+		<weaponClasses>
+			<li>RangedLight</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>28000</WorkToMake>
+			<Mass>2.8</Mass>
+			<Bulk>6.2</Bulk>
+			<SightsEfficiency>1.2</SightsEfficiency>
+			<ShotSpread>0.12</ShotSpread>
+			<SwayFactor>1.12</SwayFactor>
+			<RangedWeapon_Cooldown>0.36</RangedWeapon_Cooldown>
+		</statBases>
+		<costList>
+			<Steel>45</Steel>
+			<Tungsteel>20</Tungsteel>
+			<ComponentStamped>4</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>6</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.28</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_10mmAuto_FMJ</defaultProjectile>
+				<burstShotCount>5</burstShotCount>
+				<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+				<warmupTime>0.42</warmupTime>
+				<range>28</range>
+				<soundCast>Shot_HeavySMG</soundCast>
+				<soundCastTail>GunTail_Light</soundCastTail>
+				<muzzleFlashScale>8</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>30</magazineSize>
+				<reloadTime>2.8</reloadTime>
+				<ammoSet>AmmoSet_10mmAuto</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aimedBurstShotCount>3</aimedBurstShotCount>
+				<aiAimMode>Snapshot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>CE_AI_AssaultWeapon</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>7</power>
+				<cooldownTime>1.55</cooldownTime>
+				<chanceFactor>1.5</chanceFactor>
+				<armorPenetrationBlunt>0.72</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>7</power>
+				<cooldownTime>1.55</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>0.72</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>7</power>
+				<cooldownTime>1.55</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>0.72</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W28_Sandstorm</defName>
+		<label>VOID-12A Sandstorm</label>
+		<description>Magazine-fed 12-gauge automatic combat shotgun with a 12-round box magazine, vented desert-tan shroud, holographic optic, and breacher muzzle choke. Devastating in 3-round close-quarters bursts.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W28_NB_HeavyAutoShotgun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.35,1.35)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Shotgun</soundInteract>
+		<uiIconScale>1.05</uiIconScale>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>36000</WorkToMake>
+			<Mass>4.6</Mass>
+			<Bulk>11.2</Bulk>
+			<SightsEfficiency>1.25</SightsEfficiency>
+			<ShotSpread>0.12</ShotSpread>
+			<SwayFactor>1.28</SwayFactor>
+			<RangedWeapon_Cooldown>0.58</RangedWeapon_Cooldown>
+		</statBases>
+		<costList>
+			<Steel>60</Steel>
+			<Tungsteel>25</Tungsteel>
+			<ComponentStamped>5</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.25</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_12Gauge_Buck</defaultProjectile>
+				<burstShotCount>3</burstShotCount>
+				<ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+				<warmupTime>0.52</warmupTime>
+				<range>21</range>
+				<soundCast>Shot_Shotgun_NoRack</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>12</magazineSize>
+				<reloadTime>3.6</reloadTime>
+				<ammoSet>AmmoSet_12Gauge</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aimedBurstShotCount>2</aimedBurstShotCount>
+				<aiAimMode>Snapshot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>CE_AI_AssaultWeapon</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>1.75</cooldownTime>
+				<chanceFactor>1.5</chanceFactor>
+				<armorPenetrationBlunt>1.15</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>1.7</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>0.95</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>1.7</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>1.35</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W29_Specter</defName>
+		<label>VOID-939 Specter</label>
+		<description>Integrally suppressed heavy submachine gun chambered in armor-piercing subsonic 9x39mm. Rectangular armored suppressor, 30-round curved magazine, vertical grip, and red-dot sight for quiet, accurate anti-armor work.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W29_NB_HeavySMG</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.35,1.35)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_SMG</soundInteract>
+		<uiIconScale>1.05</uiIconScale>
+		<weaponClasses>
+			<li>RangedLight</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>38000</WorkToMake>
+			<Mass>3.4</Mass>
+			<Bulk>8.4</Bulk>
+			<SightsEfficiency>1.25</SightsEfficiency>
+			<ShotSpread>0.09</ShotSpread>
+			<SwayFactor>1.08</SwayFactor>
+			<RangedWeapon_Cooldown>0.38</RangedWeapon_Cooldown>
+		</statBases>
+		<equippedStatOffsets>
+			<HuntingStealth>0.35</HuntingStealth>
+		</equippedStatOffsets>
+		<costList>
+			<Steel>50</Steel>
+			<Tungsteel>25</Tungsteel>
+			<ComponentStamped>5</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.12</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_9x39mmSoviet_FMJ</defaultProjectile>
+				<burstShotCount>5</burstShotCount>
+				<ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+				<warmupTime>0.58</warmupTime>
+				<range>38</range>
+				<soundCast>Shot_MachinePistol</soundCast>
+				<soundCastTail>GunTail_Light</soundCastTail>
+				<muzzleFlashScale>5</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>30</magazineSize>
+				<reloadTime>3</reloadTime>
+				<ammoSet>AmmoSet_9x39mmSoviet</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aimedBurstShotCount>3</aimedBurstShotCount>
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>CE_AI_AssaultWeapon</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>7</power>
+				<cooldownTime>1.55</cooldownTime>
+				<chanceFactor>1.5</chanceFactor>
+				<armorPenetrationBlunt>0.72</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>7</power>
+				<cooldownTime>1.55</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>0.72</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>7</power>
+				<cooldownTime>1.55</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>0.72</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W30_Gustaf</defName>
+		<label>VOID-84 Gustaf</label>
+		<description>Armored 84x246mmR recoilless anti-tank launcher with a reinforced steel tube, rear Venturi exhaust cone, and ballistic rangefinding optic. Built to neutralize heavy armor, fortifications, and centipedes.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W30_NB_AntiTankRocketLauncher</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.85,1.85)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>0.82</uiIconScale>
+		<equippedDistanceOffset>0.10</equippedDistanceOffset>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>56000</WorkToMake>
+			<Mass>8.8</Mass>
+			<Bulk>34</Bulk>
+			<SightsEfficiency>2.15</SightsEfficiency>
+			<ShotSpread>0.09</ShotSpread>
+			<SwayFactor>1.42</SwayFactor>
+			<RangedWeapon_Cooldown>1.25</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.25</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>85</Steel>
+			<Tungsteel>45</Tungsteel>
+			<ComponentStamped>8</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>9</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.1</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_84x246mmR_HEAT</defaultProjectile>
+				<burstShotCount>1</burstShotCount>
+				<warmupTime>1.85</warmupTime>
+				<minRange>5.9</minRange>
+				<range>72</range>
+				<soundCast>RocketswarmLauncher_Fire</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>16</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>1</magazineSize>
+				<reloadTime>4.8</reloadTime>
+				<ammoSet>AmmoSet_84x246mmR</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>CE_AI_AOE</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.75</cooldownTime>
+				<chanceFactor>0.9</chanceFactor>
+				<armorPenetrationBlunt>3.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>2.45</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>2.8</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.65</cooldownTime>
+				<chanceFactor>1.3</chanceFactor>
+				<armorPenetrationBlunt>3.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W31_Frostbite</defName>
+		<label>VOID-68 Frostbite</label>
+		<description>Arctic tactical assault carbine chambered in high-pressure .277 Fury (6.8x51mm). Outfitted with a prism ACOG optic, PEQ laser unit, M-LOK handguard, and handstop for fast handling and crisp mid-range punch.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W31_NB_TacticalCarbine</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.45,1.45)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>1.0</uiIconScale>
+		<weaponClasses>
+			<li>RangedLight</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>42000</WorkToMake>
+			<Mass>3.8</Mass>
+			<Bulk>9.6</Bulk>
+			<SightsEfficiency>1.5</SightsEfficiency>
+			<ShotSpread>0.06</ShotSpread>
+			<SwayFactor>1.1</SwayFactor>
+			<RangedWeapon_Cooldown>0.36</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.25</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>55</Steel>
+			<Tungsteel>30</Tungsteel>
+			<ComponentStamped>6</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.42</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_277Fury_FMJ</defaultProjectile>
+				<burstShotCount>4</burstShotCount>
+				<ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+				<warmupTime>0.85</warmupTime>
+				<range>62</range>
+				<soundCast>Shot_AssaultRifle</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>25</magazineSize>
+				<reloadTime>3.2</reloadTime>
+				<ammoSet>AmmoSet_277Fury</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aimedBurstShotCount>2</aimedBurstShotCount>
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>CE_AI_AR</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>1.65</cooldownTime>
+				<chanceFactor>1.5</chanceFactor>
+				<armorPenetrationBlunt>0.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>1.65</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>0.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>1.65</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>0.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W32_Overwatch</defName>
+		<label>VOID-50M Overwatch</label>
+		<description>Precision heavy machine gun and DMR hybrid chambered in .50 BMG, fed from an exposed 40-round belt cassette. Combines an armored DMR optic, precision stock, and DMR bipod for either pinpoint semi-auto fire or short bursts.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W32_NB_HeavyHMG_DMR</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.80,1.80)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_Rifle</soundInteract>
+		<uiIconScale>0.85</uiIconScale>
+		<equippedDistanceOffset>0.12</equippedDistanceOffset>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>66000</WorkToMake>
+			<Mass>13.8</Mass>
+			<Bulk>20.5</Bulk>
+			<SightsEfficiency>2.45</SightsEfficiency>
+			<ShotSpread>0.035</ShotSpread>
+			<SwayFactor>1.88</SwayFactor>
+			<RangedWeapon_Cooldown>0.62</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.3</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>95</Steel>
+			<Tungsteel>60</Tungsteel>
+			<ComponentStamped>9</ComponentStamped>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>10</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.48</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_50BMG_FMJ</defaultProjectile>
+				<burstShotCount>4</burstShotCount>
+				<ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+				<warmupTime>1.65</warmupTime>
+				<range>84</range>
+				<soundCast>DMS_MachineGunHeavy_Shot</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>14</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>40</magazineSize>
+				<reloadTime>5.6</reloadTime>
+				<ammoSet>AmmoSet_50BMG</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aimedBurstShotCount>2</aimedBurstShotCount>
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>Bipod_DMR</li>
+			<li>CE_AI_Suppressive</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.75</cooldownTime>
+				<chanceFactor>0.9</chanceFactor>
+				<armorPenetrationBlunt>3.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>2.45</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>2.8</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.65</cooldownTime>
+				<chanceFactor>1.3</chanceFactor>
+				<armorPenetrationBlunt>3.9</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseHumanMakeableGun">
+		<defName>Voidling_W34_Hyperion</defName>
+		<label>VOID-RG12S Hyperion</label>
+		<description>Long-range electromagnetic sniper rifle firing 12mm railgun sabot darts. Dual cyan accelerator rails, arctic precision scope, skeletonized stock, and DMR bipod deliver surgical hypersonic lethality at extreme range.</description>
+		<graphicData>
+			<texPath>Things/Item/Equipment/WeaponRanged/W34_NB_RailgunSniper</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.95,1.95)</drawSize>
+		</graphicData>
+		<soundInteract>Interact_ChargeRifle</soundInteract>
+		<uiIconScale>0.80</uiIconScale>
+		<equippedDistanceOffset>0.15</equippedDistanceOffset>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<statBases>
+			<WorkToMake>84000</WorkToMake>
+			<Mass>10.4</Mass>
+			<Bulk>15.5</Bulk>
+			<SightsEfficiency>3.3</SightsEfficiency>
+			<ShotSpread>0.012</ShotSpread>
+			<SwayFactor>1.42</SwayFactor>
+			<RangedWeapon_Cooldown>1.05</RangedWeapon_Cooldown>
+			<NightVisionEfficiency>0.45</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>55</Steel>
+			<Tungsteel>65</Tungsteel>
+			<Plasteel>40</Plasteel>
+			<ComponentStamped>8</ComponentStamped>
+			<ComponentSpacer>4</ComponentSpacer>
+		</costList>
+		<recipeMaker>
+			<researchPrerequisites Inherit="False">
+				<li>PrecisionRifling</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>12</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.25</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_12mmRailgun_Sabot</defaultProjectile>
+				<burstShotCount>1</burstShotCount>
+				<warmupTime>2.35</warmupTime>
+				<range>98</range>
+				<soundCast>Shot_ChargeBlaster</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>11</muzzleFlashScale>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>8</magazineSize>
+				<reloadTime>4.8</reloadTime>
+				<ammoSet>AmmoSet_12mmRailgun</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+		<weaponTags Inherit="False">
+			<li>Bipod_DMR</li>
+			<li>CE_AI_SR</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2.35</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>2.4</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>11</power>
+				<cooldownTime>2.15</cooldownTime>
+				<chanceFactor>1</chanceFactor>
+				<armorPenetrationBlunt>1.85</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>muzzle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2.25</cooldownTime>
+				<chanceFactor>1.2</chanceFactor>
+				<armorPenetrationBlunt>2.4</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+			</li>
+		</tools>
+	</ThingDef>
+</Defs>

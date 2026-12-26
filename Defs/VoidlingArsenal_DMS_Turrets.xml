@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- ================================================================
+	     Voidling Arsenal — DMS Heavy Manned Emplacements (4 Turrets CE)
+	     Textures : 512x512 RGBA top-down Nano Banana DMS showcase sprites
+	     ================================================================ -->
+
+	<DesignatorDropdownGroupDef>
+		<defName>Voidling_DMS_MannedTurrets</defName>
+		<label>VOID heavy emplacements</label>
+			<iconSource>Placed</iconSource>
+	</DesignatorDropdownGroupDef>
+
+	<!-- ================================================================
+	     1. DMS-SG40 "Shredder" — 40x102mm Heavy Automatic Shotgun Cannon
+	     Caliber source: Aoba.DeadManSwitch.MobileDragoon (AmmoSet_40x102mm)
+	     ================================================================ -->
+
+	<ThingDef ParentName="BaseTurretGun">
+		<defName>Voidling_Gun_Shredder</defName>
+		<label>VOID-SG40 Shredder</label>
+		<description>Heavy 40x102mm automatic shotgun cannon built on a VOID armored recoil cradle. Shreds infantry swarms at close-to-medium range with 18-pellet heavy buckshot, punches armor with 40mm slugs, or disables mechanoids with ElectroSlug EMP rounds.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_SG40_gun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<SightsEfficiency>1.15</SightsEfficiency>
+			<ShotSpread>0.12</ShotSpread>
+			<SwayFactor>1.25</SwayFactor>
+			<RangedWeapon_Cooldown>0.42</RangedWeapon_Cooldown>
+			<Mass>24</Mass>
+		</statBases>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.85</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_40x102mm_Buck</defaultProjectile>
+				<warmupTime>1.15</warmupTime>
+				<range>38</range>
+				<ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+				<burstShotCount>4</burstShotCount>
+				<soundCast>Shot_Shotgun</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>15</muzzleFlashScale>
+				<recoilPattern>Mounted</recoilPattern>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>24</magazineSize>
+				<reloadTime>5.8</reloadTime>
+				<ammoSet>AmmoSet_40x102mm</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aimedBurstShotCount>2</aimedBurstShotCount>
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aiAimMode>Snapshot</aiAimMode>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="TurretMannedBuildableBase">
+		<defName>Voidling_Turret_Shredder</defName>
+		<label>VOID-SG40 Shredder (40x102mm)</label>
+		<description>Manned VOID 40x102mm heavy automatic shotgun emplacement on an armored tripod mount. Devastating anti-swarm and anti-mechanoid CQB defense firing buckshot, heavy slugs, or EMP ElectroSlugs.</description>
+		<constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_Tripod_Heavy_base</texPath>
+			<drawSize>(2.0,2.0)</drawSize>
+			<shadowData>
+				<volume>(0.32,0.28,0.55)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/DMS_Turrets/DMS_SG40_uiIcon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>220</MaxHitPoints>
+			<WorkToBuild>24000</WorkToBuild>
+			<Mass>46</Mass>
+			<Bulk>65</Bulk>
+		</statBases>
+		<costList>
+			<Steel>120</Steel>
+			<Tungsteel>60</Tungsteel>
+			<ComponentStamped>4</ComponentStamped>
+			<ComponentIndustrial>4</ComponentIndustrial>
+		</costList>
+		<building>
+			<turretGunDef>Voidling_Gun_Shredder</turretGunDef>
+			<turretTopDrawSize>2.2</turretTopDrawSize>
+			<ai_combatDangerous>true</ai_combatDangerous>
+			<turretBurstCooldownTime>0.42</turretBurstCooldownTime>
+		</building>
+		<designatorDropdown>Voidling_DMS_MannedTurrets</designatorDropdown>
+		<placeWorkers>
+			<li>PlaceWorker_TurretTop</li>
+			<li>PlaceWorker_ShowTurretRadius</li>
+		</placeWorkers>
+		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+		<researchPrerequisites>
+			<li>PrecisionRifling</li>
+			<li>DMS_EquipmentElite</li>
+			<li>CE_TurretHeavyWeapons</li>
+		</researchPrerequisites>
+		<minifiedDef>MinifiedThing</minifiedDef>
+	</ThingDef>
+
+	<!-- ================================================================
+	     2. DMS-AC30 "Rampart" — 30x173mm NATO Heavy Autocannon
+	     ================================================================ -->
+
+	<ThingDef ParentName="BaseTurretGun">
+		<defName>Voidling_Gun_Rampart</defName>
+		<label>VOID-AC30 Rampart</label>
+		<description>Belt-fed 30x173mm NATO heavy chain-gun emplacement fitted with twin hydraulic recuperators, V-shaped ballistic gun-shield, and armored ballistic optics. Delivers sustained armor-piercing and sabot fire against heavy mechanoids and armored vehicles.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_AC30_gun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<SightsEfficiency>1.45</SightsEfficiency>
+			<ShotSpread>0.04</ShotSpread>
+			<SwayFactor>1.55</SwayFactor>
+			<RangedWeapon_Cooldown>0.45</RangedWeapon_Cooldown>
+			<Mass>42</Mass>
+		</statBases>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.75</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_30x173mmNATO_AP</defaultProjectile>
+				<warmupTime>1.45</warmupTime>
+				<minRange>3</minRange>
+				<range>82</range>
+				<ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+				<burstShotCount>6</burstShotCount>
+				<soundCast>HeavyMG</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>18</muzzleFlashScale>
+				<recoilPattern>Mounted</recoilPattern>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>80</magazineSize>
+				<reloadTime>8.2</reloadTime>
+				<ammoSet>AmmoSet_30x173mmNATO</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aimedBurstShotCount>3</aimedBurstShotCount>
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="TurretMannedBuildableBase">
+		<defName>Voidling_Turret_Rampart</defName>
+		<label>VOID-AC30 Rampart (30x173mm)</label>
+		<description>Manned VOID 30x173mm NATO heavy autocannon on an armored tripod mount. Positioned between medium machine guns and heavy flak cannons, capable of chewing through centipedes and light armor at long range.</description>
+		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_Tripod_Heavy_base</texPath>
+			<drawSize>(2.1,2.1)</drawSize>
+			<shadowData>
+				<volume>(0.35,0.3,0.6)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/DMS_Turrets/DMS_AC30_uiIcon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>280</MaxHitPoints>
+			<WorkToBuild>32000</WorkToBuild>
+			<Mass>78</Mass>
+			<Bulk>95</Bulk>
+		</statBases>
+		<costList>
+			<Steel>160</Steel>
+			<Tungsteel>90</Tungsteel>
+			<ComponentStamped>6</ComponentStamped>
+			<ComponentIndustrial>5</ComponentIndustrial>
+		</costList>
+		<building>
+			<turretGunDef>Voidling_Gun_Rampart</turretGunDef>
+			<turretTopDrawSize>2.45</turretTopDrawSize>
+			<ai_combatDangerous>true</ai_combatDangerous>
+			<turretBurstCooldownTime>0.45</turretBurstCooldownTime>
+		</building>
+		<designatorDropdown>Voidling_DMS_MannedTurrets</designatorDropdown>
+		<placeWorkers>
+			<li>PlaceWorker_TurretTop</li>
+			<li>PlaceWorker_ShowTurretRadius</li>
+		</placeWorkers>
+		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+		<researchPrerequisites>
+			<li>PrecisionRifling</li>
+			<li>DMS_EquipmentElite</li>
+			<li>CE_TurretHeavyWeapons</li>
+		</researchPrerequisites>
+		<minifiedDef>MinifiedThing</minifiedDef>
+	</ThingDef>
+
+	<!-- ================================================================
+	     3. DMS-BF40 "Aegis-40" — 40x365mm Bofors Heavy Automatic Cannon
+	     ================================================================ -->
+
+	<ThingDef ParentName="BaseTurretGun">
+		<defName>Voidling_Gun_AegisBofors</defName>
+		<label>VOID-BF40 Aegis-40</label>
+		<description>Heavy clip-fed 40x365mm Bofors-pattern automatic cannon with fire-control rangefinder dome, dual traverse handwheels, and twin flank gun-shields. Fires 175mm-penetration APFSDS sabot rounds or timed-fuze airburst HE shells at extreme range.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_BF40_gun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<SightsEfficiency>1.85</SightsEfficiency>
+			<ShotSpread>0.03</ShotSpread>
+			<SwayFactor>1.75</SwayFactor>
+			<RangedWeapon_Cooldown>0.85</RangedWeapon_Cooldown>
+			<Mass>65</Mass>
+		</statBases>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.35</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_40x365mmBofors_AP</defaultProjectile>
+				<warmupTime>1.85</warmupTime>
+				<minRange>6</minRange>
+				<range>94</range>
+				<ticksBetweenBurstShots>16</ticksBetweenBurstShots>
+				<burstShotCount>3</burstShotCount>
+				<soundCast>120mm</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>22</muzzleFlashScale>
+				<recoilPattern>Mounted</recoilPattern>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>24</magazineSize>
+				<reloadTime>8.8</reloadTime>
+				<ammoSet>AmmoSet_40x365mmBofors</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aimedBurstShotCount>2</aimedBurstShotCount>
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="TurretMannedBuildableBase">
+		<defName>Voidling_Turret_AegisBofors</defName>
+		<label>VOID-BF40 Aegis-40 (40x365mm)</label>
+		<description>Manned 2x2 VOID 40x365mm Bofors heavy automatic cannon mounted on a reinforced tripod ring. Long-range anti-armor and airburst defense capable of engaging heavy mechanoids and fortified siege lines.</description>
+		<constructionSkillPrerequisite>9</constructionSkillPrerequisite>
+		<size>(2,2)</size>
+		<rotatable>true</rotatable>
+		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
+		<fillPercent>0.9</fillPercent>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_Tripod_Heavy_base</texPath>
+			<drawSize>(2.7,2.7)</drawSize>
+			<shadowData>
+				<volume>(0.55,0.4,0.85)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/DMS_Turrets/DMS_BF40_uiIcon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>380</MaxHitPoints>
+			<WorkToBuild>42000</WorkToBuild>
+			<Mass>135</Mass>
+			<Bulk>140</Bulk>
+		</statBases>
+		<costList>
+			<Steel>200</Steel>
+			<Tungsteel>130</Tungsteel>
+			<ComponentStamped>8</ComponentStamped>
+			<ComponentIndustrial>6</ComponentIndustrial>
+		</costList>
+		<building>
+			<turretGunDef>Voidling_Gun_AegisBofors</turretGunDef>
+			<turretTopDrawSize>3.4</turretTopDrawSize>
+			<ai_combatDangerous>true</ai_combatDangerous>
+			<turretBurstCooldownTime>0.85</turretBurstCooldownTime>
+		</building>
+		<designatorDropdown>Voidling_DMS_MannedTurrets</designatorDropdown>
+		<placeWorkers>
+			<li>PlaceWorker_TurretTop</li>
+			<li>PlaceWorker_ShowTurretRadius</li>
+		</placeWorkers>
+		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+		<researchPrerequisites>
+			<li>PrecisionRifling</li>
+			<li>DMS_EquipmentElite</li>
+			<li>CE_TurretHeavyWeapons</li>
+		</researchPrerequisites>
+		<minifiedDef>MinifiedThing</minifiedDef>
+	</ThingDef>
+
+	<!-- ================================================================
+	     4. DMS-RL5 "Salvo-5" — 5-Tube SPG-9 Recoilless Rocket Pod
+	     ================================================================ -->
+
+	<ThingDef ParentName="BaseTurretGun">
+		<defName>Voidling_Gun_SalvoPod</defName>
+		<label>VOID-RL5 Salvo-5</label>
+		<description>Five-tube recoilless SPG-9 rocket launcher cluster with armored Venturi blast deflector and side-mounted ballistic optical rangefinder. Fires single precision anti-tank rockets or devastating 5-rocket salvos in HEAT, Thermobaric, Frag, or EMP warheads.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_RL5_gun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<SightsEfficiency>2.0</SightsEfficiency>
+			<ShotSpread>0.09</ShotSpread>
+			<SwayFactor>2.1</SwayFactor>
+			<RangedWeapon_Cooldown>1.1</RangedWeapon_Cooldown>
+			<Mass>36</Mass>
+		</statBases>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.6</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_SPG9Rocket_HEAT</defaultProjectile>
+				<warmupTime>2.1</warmupTime>
+				<minRange>10</minRange>
+				<range>80</range>
+				<ticksBetweenBurstShots>18</ticksBetweenBurstShots>
+				<burstShotCount>5</burstShotCount>
+				<soundCast>120mm</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>24</muzzleFlashScale>
+				<recoilPattern>Mounted</recoilPattern>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>5</magazineSize>
+				<reloadTime>9.5</reloadTime>
+				<ammoSet>AmmoSet_SPG9Rocket</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aimedBurstShotCount>2</aimedBurstShotCount>
+				<aiUseBurstMode>FALSE</aiUseBurstMode>
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="TurretMannedBuildableBase">
+		<defName>Voidling_Turret_SalvoPod</defName>
+		<label>VOID-RL5 Salvo-5 (5x SPG-9)</label>
+		<description>Manned 2x2 VOID 5-tube SPG-9 recoilless rocket pod on an armored tripod mount, with side-mounted operator controls and optical rangefinder clear of the rear Venturi backblast. Fires single anti-armor rockets or full 5-tube Thermobaric/HEAT/EMP salvos.</description>
+		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+		<size>(2,2)</size>
+		<rotatable>true</rotatable>
+		<interactionCellOffset>(-1,0,0)</interactionCellOffset>
+		<fillPercent>0.9</fillPercent>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_Tripod_Heavy_base</texPath>
+			<drawSize>(2.6,2.6)</drawSize>
+			<shadowData>
+				<volume>(0.55,0.38,0.8)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/DMS_Turrets/DMS_RL5_uiIcon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<WorkToBuild>30000</WorkToBuild>
+			<Mass>85</Mass>
+			<Bulk>110</Bulk>
+		</statBases>
+		<costList>
+			<Steel>150</Steel>
+			<Tungsteel>85</Tungsteel>
+			<ComponentStamped>5</ComponentStamped>
+			<ComponentIndustrial>5</ComponentIndustrial>
+		</costList>
+		<building>
+			<turretGunDef>Voidling_Gun_SalvoPod</turretGunDef>
+			<turretTopDrawSize>3.0</turretTopDrawSize>
+			<ai_combatDangerous>true</ai_combatDangerous>
+			<turretBurstCooldownTime>1.1</turretBurstCooldownTime>
+		</building>
+		<designatorDropdown>Voidling_DMS_MannedTurrets</designatorDropdown>
+		<placeWorkers>
+			<li>PlaceWorker_TurretTop</li>
+			<li>PlaceWorker_ShowTurretRadius</li>
+		</placeWorkers>
+		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+		<researchPrerequisites>
+			<li>PrecisionRifling</li>
+			<li>DMS_EquipmentElite</li>
+			<li>CE_TurretHeavyWeapons</li>
+		</researchPrerequisites>
+		<minifiedDef>MinifiedThing</minifiedDef>
+	</ThingDef>
+
+</Defs>
