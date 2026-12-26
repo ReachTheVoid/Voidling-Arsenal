@@ -259,7 +259,7 @@
 	<ThingDef ParentName="ArmorMachineableBase">
 		<defName>Voidling_Apparel_JuggernautArmor</defName>
 		<label>VOID-A2 Juggernaut armor</label>
-		<description>Ultra-heavy VOID industrial siege armor engineered to bridge frontline Marine armor and Cataphract plates. Built with thick riveted olive-drab composite glacis plates, oversized multi-layer hazard-striped pauldrons, and a bulky quad-exhaust dorsal servo-pack. Its sheer bulk slows movement and fine work, yet delivers formidable ballistic protection, hermetic sealing, and stalwart resistance against enemy suppression.</description>
+		<description>Ultra-heavy VOID industrial siege armor engineered to bridge frontline Marine armor and Cataphract plates. Built with thick riveted olive-drab composite glacis plates, oversized multi-layer hazard-striped pauldrons, and a bulky quad-exhaust dorsal servo-pack. Its sheer weight slows movement, yet delivers formidable ballistic protection, hermetic sealing, and stalwart resistance against enemy suppression.</description>
 		<techLevel>Spacer</techLevel>
 		<recipeMaker>
 			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
@@ -314,7 +314,6 @@
 		</costList>
 		<equippedStatOffsets>
 			<MoveSpeed>-0.40</MoveSpeed>
-			<WorkSpeedGlobal>-0.10</WorkSpeedGlobal>
 			<CarryWeight>96</CarryWeight>
 			<CarryBulk>16</CarryBulk>
 			<ShootingAccuracyPawn>0.10</ShootingAccuracyPawn>
