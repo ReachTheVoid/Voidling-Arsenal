@@ -6,9 +6,9 @@
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
-	<description>A complete industrial-military VOID arsenal designed for Combat Extended and The Dead Man's Switch: 18 high-resolution 512x512 man-portable weapons (from .50 AE heavy pistol and 10mm PDW to 20mm/30mm anti-materiel cannons and 12mm railguns) plus 4 manned heavy emplacements (40x102mm Shredder shotgun cannon, 30x173mm Rampart autocannon, 2x2 40x365mm Bofors Aegis-40, and 2x2 5-tube SPG-9 Salvo-5 rocket pod).
+	<description>A complete industrial-military VOID arsenal designed for Combat Extended and The Dead Man's Switch: 24 high-resolution 512x512 man-portable weapons (from .50 AE heavy pistol, 10mm PDW, and 12-gauge PDW-shotgun to 50mm break-action grenade cannon, 20mm/30mm anti-materiel cannons, and full 6mm &amp; 12mm railgun lineups) plus 4 manned heavy emplacements (40x102mm Shredder shotgun cannon, 30x173mm Rampart autocannon, 2x2 40x365mm Bofors Aegis-40, and 2x2 5-tube SPG-9 Salvo-5 rocket pod).
 
-All weapons and emplacements are balanced directly against Combat Extended and DMS curves, feature full CE fire modes (Auto / Burst / Semi), bipods, optics, night-vision / stealth stats, and unlock through Precision Rifling + Military Equipment (plus Heavy Turrets for emplacements).</description>
+All weapons and emplacements are balanced directly against Combat Extended and DMS curves, feature full CE fire modes (Auto / Burst / Semi), bipods, optics, night-vision / stealth stats, and unlock through Precision Rifling + Military Equipment (plus Pulse-Charged Munitions for the 6mm railguns, and Heavy Turrets for emplacements).</description>
 	<modDependencies>
 		<li>
 			<packageId>Aoba.DeadManSwitch.Core</packageId>

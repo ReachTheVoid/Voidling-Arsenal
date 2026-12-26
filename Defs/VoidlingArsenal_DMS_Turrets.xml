@@ -183,6 +183,7 @@
 			<WorkToBuild>32000</WorkToBuild>
 			<Mass>78</Mass>
 			<Bulk>95</Bulk>
+			<NightVisionEfficiency>0.35</NightVisionEfficiency>
 		</statBases>
 		<costList>
 			<Steel>160</Steel>
@@ -286,6 +287,7 @@
 			<WorkToBuild>42000</WorkToBuild>
 			<Mass>135</Mass>
 			<Bulk>140</Bulk>
+			<NightVisionEfficiency>0.55</NightVisionEfficiency>
 		</statBases>
 		<costList>
 			<Steel>200</Steel>
@@ -346,6 +348,8 @@
 				<soundCast>120mm</soundCast>
 				<soundCastTail>GunTail_Heavy</soundCastTail>
 				<muzzleFlashScale>24</muzzleFlashScale>
+				<ai_AvoidFriendlyFireRadius>5</ai_AvoidFriendlyFireRadius>
+				<ai_IsBuildingDestroyer>true</ai_IsBuildingDestroyer>
 				<recoilPattern>Mounted</recoilPattern>
 				<targetParams>
 					<canTargetLocations>true</canTargetLocations>
@@ -389,6 +393,7 @@
 			<WorkToBuild>30000</WorkToBuild>
 			<Mass>85</Mass>
 			<Bulk>110</Bulk>
+			<NightVisionEfficiency>0.5</NightVisionEfficiency>
 		</statBases>
 		<costList>
 			<Steel>150</Steel>
