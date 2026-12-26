@@ -90,9 +90,6 @@
 					<baseLayer>30</baseLayer>
 				</li>
 			</renderNodeProperties>
-			<renderSkipFlags>
-				<li>Body</li>
-			</renderSkipFlags>
 			<blocksAddedPartWoundGraphics>true</blocksAddedPartWoundGraphics>
 			<layers>
 				<li>Middle</li>
