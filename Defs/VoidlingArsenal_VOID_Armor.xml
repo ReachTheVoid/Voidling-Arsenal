@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- ================================================================
+	     Voidling Arsenal — VOID-A1 / H1 Vanguard Power Armor Set
+	     Tier: Combat Extended Recon <-> Marine bridge (18/40 body, 14/31 helmet)
+	     Textures: 512x512 RGBA 3-view orthographic VOID sprites
+	     ================================================================ -->
+
+	<ThingDef ParentName="ArmorMachineableBase">
+		<defName>Voidling_Apparel_VanguardArmor</defName>
+		<label>VOID-A1 Vanguard armor</label>
+		<description>Mid-heavy VOID industrial power armor bridging agile Recon mobility and frontline Marine protection. Built from layered matte olive-drab plasteel and tungsteel plates over a compact spinal servo-actuator frame, it absorbs rifle armor-piercing fire without slowing the wearer down while providing generous carry capacity for heavy VOID weaponry.</description>
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<researchPrerequisites Inherit="False">
+				<li>ReconArmor</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="False">
+				<li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/VOID_VanguardArmor/Icon</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.15</drawSize>
+		</graphicData>
+		<uiIconScale>1.05</uiIconScale>
+		<generateCommonality>0.5</generateCommonality>
+		<tradeTags>
+			<li>HiTechArmor</li>
+			<li>Armor</li>
+			<li>DMS_Armor</li>
+		</tradeTags>
+		<thingCategories>
+			<li>ApparelArmor</li>
+		</thingCategories>
+		<statBases>
+			<WorkToMake>52000</WorkToMake>
+			<MaxHitPoints>450</MaxHitPoints>
+			<Mass>38</Mass>
+			<Bulk>88</Bulk>
+			<WornBulk>13</WornBulk>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>18</ArmorRating_Sharp>
+			<ArmorRating_Blunt>40</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.50</ArmorRating_Heat>
+			<ArmorRating_Electric>0.40</ArmorRating_Electric>
+			<Insulation_Cold>66</Insulation_Cold>
+			<Insulation_Heat>10</Insulation_Heat>
+			<EquipDelay>12</EquipDelay>
+		</statBases>
+		<costList>
+			<Plasteel>90</Plasteel>
+			<Tungsteel>60</Tungsteel>
+			<Polyester>35</Polyester>
+			<ComponentStamped>6</ComponentStamped>
+			<ComponentSpacer>3</ComponentSpacer>
+		</costList>
+		<equippedStatOffsets>
+			<CarryWeight>72</CarryWeight>
+			<CarryBulk>12</CarryBulk>
+			<ShootingAccuracyPawn>0.10</ShootingAccuracyPawn>
+			<Suppressability>-0.10</Suppressability>
+			<ToxicEnvironmentResistance>0.50</ToxicEnvironmentResistance>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.3</SlaveSuppressionOffset>
+			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.32</VacuumResistance>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Hands</li>
+				<li>Legs</li>
+				<li>Feet</li>
+			</bodyPartGroups>
+			<renderNodeProperties>
+				<li>
+					<nodeClass>DMS.PawnRenderNode_ApparelUniform</nodeClass>
+					<workerClass>DMS.PawnRenderNodeWorker_ApparelUniform_Body</workerClass>
+					<parentTagDef>ApparelBody</parentTagDef>
+					<texPath>Things/Apparel/VOID_VanguardArmor/Apparel</texPath>
+					<baseLayer>30</baseLayer>
+				</li>
+			</renderNodeProperties>
+			<renderSkipFlags>
+				<li>Body</li>
+			</renderSkipFlags>
+			<blocksAddedPartWoundGraphics>true</blocksAddedPartWoundGraphics>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+				<li>Spacefarer</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>DMS_Tactical</li>
+				<li>SpacerMilitary</li>
+			</tags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+			<soundWear>Wear_PowerArmor</soundWear>
+			<soundRemove>Remove_PowerArmor</soundRemove>
+		</apparel>
+		<comps>
+			<li Class="CompProperties_Biocodable" />
+		</comps>
+		<modExtensions>
+			<li Class="CombatExtended.PartialArmorExt">
+				<stats>
+					<li>
+						<ArmorRating_Sharp>0.70</ArmorRating_Sharp>
+						<parts>
+							<li>Neck</li>
+							<li>Hand</li>
+							<li>Foot</li>
+						</parts>
+					</li>
+					<li>
+						<ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+						<parts>
+							<li>Neck</li>
+							<li>Hand</li>
+							<li>Foot</li>
+						</parts>
+					</li>
+				</stats>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="ArmorHelmetMakeableBase">
+		<defName>Voidling_Apparel_VanguardHelmet</defName>
+		<label>VOID-H1 Vanguard helmet</label>
+		<description>Fully sealed VOID armored tactical helmet featuring a ballistic plasteel-tungsteel shell, integrated amber-gold HUD visor with low-light optics, cheek respirator filters, and armored ear comm-pods. Bridges Recon optics and Marine ballistic protection.</description>
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<researchPrerequisites Inherit="False">
+				<li>ReconArmor</li>
+				<li>DMS_EquipmentElite</li>
+			</researchPrerequisites>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="False">
+				<li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<texPath>Things/Apparel/VOID_VanguardHelmet/Icon</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<uiIconScale>1.15</uiIconScale>
+		<generateCommonality>0.5</generateCommonality>
+		<tradeTags>
+			<li>HiTechArmor</li>
+			<li>Armor</li>
+			<li>DMS_Armor</li>
+		</tradeTags>
+		<thingCategories>
+			<li>ApparelArmor</li>
+		</thingCategories>
+		<statBases>
+			<WorkToMake>19000</WorkToMake>
+			<MaxHitPoints>215</MaxHitPoints>
+			<Mass>3.8</Mass>
+			<Bulk>4.5</Bulk>
+			<WornBulk>1</WornBulk>
+			<Flammability>0</Flammability>
+			<ArmorRating_Sharp>14</ArmorRating_Sharp>
+			<ArmorRating_Blunt>31</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.50</ArmorRating_Heat>
+			<ArmorRating_Electric>0.40</ArmorRating_Electric>
+			<NightVisionEfficiency_Apparel>0.65</NightVisionEfficiency_Apparel>
+			<Insulation_Cold>4</Insulation_Cold>
+			<Insulation_Heat>2</Insulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<costList>
+			<Plasteel>30</Plasteel>
+			<Tungsteel>25</Tungsteel>
+			<Polyester>20</Polyester>
+			<ComponentStamped>2</ComponentStamped>
+			<ComponentSpacer>1</ComponentSpacer>
+		</costList>
+		<equippedStatOffsets>
+			<AimingAccuracy>0.15</AimingAccuracy>
+			<Suppressability>-0.05</Suppressability>
+			<SmokeSensitivity>-1</SmokeSensitivity>
+			<ToxicEnvironmentResistance>0.50</ToxicEnvironmentResistance>
+			<SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.1</SlaveSuppressionOffset>
+			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.66</VacuumResistance>
+		</equippedStatOffsets>
+		<apparel>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/VOID_VanguardHelmet/Apparel</wornGraphicPath>
+			<renderSkipFlags>
+				<li>Hair</li>
+				<li>Beard</li>
+				<li>Eyes</li>
+			</renderSkipFlags>
+			<immuneToToxGasExposure>true</immuneToToxGasExposure>
+			<layers>
+				<li>Overhead</li>
+				<li>OnHead</li>
+				<li>StrappedHead</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+				<li>Spacefarer</li>
+			</defaultOutfitTags>
+			<tags>
+				<li>DMS_Tactical</li>
+				<li>SpacerMilitary</li>
+			</tags>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+		</apparel>
+		<comps>
+			<li Class="CompProperties_Biocodable" />
+		</comps>
+		<modExtensions>
+			<li Class="CombatExtended.PartialArmorExt">
+				<stats>
+					<li>
+						<ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+						<parts>
+							<li>Eye</li>
+							<li>Nose</li>
+						</parts>
+					</li>
+					<li>
+						<ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+						<parts>
+							<li>Eye</li>
+							<li>Nose</li>
+						</parts>
+					</li>
+				</stats>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+</Defs>
