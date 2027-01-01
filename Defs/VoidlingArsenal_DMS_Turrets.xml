@@ -628,4 +628,105 @@
 		<minifiedDef>MinifiedThing</minifiedDef>
 	</ThingDef>
 
+	<!-- ================================================================
+	     7. VOID-76T "Bastion" — 76.2x385mmR Heavy Anti-Armor Field Cannon
+	     ================================================================ -->
+
+	<ThingDef ParentName="BaseTurretGun">
+		<defName>Voidling_Gun_Bastion</defName>
+		<label>VOID-76T Bastion</label>
+		<description>Heavy 76.2x385mmR rifled anti-armor field cannon fitted with a double-baffle muzzle brake, bore evacuator, twin hydraulic recoil cylinders, armored cheek shield, electro-optical rangefinder, and a 6-round rotary cassette autoloader. Fires devastating AP, APCR, HEAT, HE, and EMP cannon shells capable of cracking the heaviest mechanoids and fortifications.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_76T_gun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<SightsEfficiency>2.10</SightsEfficiency>
+			<ShotSpread>0.03</ShotSpread>
+			<SwayFactor>1.55</SwayFactor>
+			<RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown>
+			<Mass>95</Mass>
+		</statBases>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.4</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_762x385mmRCannonShell_AP</defaultProjectile>
+				<warmupTime>2.3</warmupTime>
+				<minRange>8</minRange>
+				<range>96</range>
+				<soundCast>120mm</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>20</muzzleFlashScale>
+				<recoilPattern>Mounted</recoilPattern>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>6</magazineSize>
+				<reloadTime>10.5</reloadTime>
+				<ammoSet>AmmoSet_762x385mmRCannonShell</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="TurretMannedBuildableBase">
+		<defName>Voidling_Turret_Bastion</defName>
+		<label>VOID-76T Bastion (76.2mm Field Cannon)</label>
+		<description>Manned 2x2 VOID 76.2x385mmR heavy anti-armor field cannon emplacement on a reinforced heavy tripod ring. Features an armored gun shield, electro-optical fire control, and a 6-round cassette autoloader delivering rapid high-velocity AP, HEAT, APCR, HE, and EMP shells.</description>
+		<constructionSkillPrerequisite>9</constructionSkillPrerequisite>
+		<size>(2,2)</size>
+		<rotatable>true</rotatable>
+		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
+		<fillPercent>0.95</fillPercent>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_Tripod_Heavy_base</texPath>
+			<drawSize>(2.85,2.85)</drawSize>
+			<shadowData>
+				<volume>(0.6,0.45,0.9)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/DMS_Turrets/DMS_76T_uiIcon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>440</MaxHitPoints>
+			<WorkToBuild>58000</WorkToBuild>
+			<Mass>165</Mass>
+			<Bulk>160</Bulk>
+			<NightVisionEfficiency>0.55</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>240</Steel>
+			<Tungsteel>120</Tungsteel>
+			<Plasteel>40</Plasteel>
+			<ComponentStamped>8</ComponentStamped>
+			<ComponentIndustrial>6</ComponentIndustrial>
+		</costList>
+		<building>
+			<turretGunDef>Voidling_Gun_Bastion</turretGunDef>
+			<turretTopDrawSize>3.65</turretTopDrawSize>
+			<ai_combatDangerous>true</ai_combatDangerous>
+			<turretBurstCooldownTime>2.4</turretBurstCooldownTime>
+		</building>
+		<designatorDropdown>Voidling_DMS_MannedTurrets</designatorDropdown>
+		<placeWorkers>
+			<li>PlaceWorker_TurretTop</li>
+			<li>PlaceWorker_ShowTurretRadius</li>
+		</placeWorkers>
+		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+		<researchPrerequisites>
+			<li>PrecisionRifling</li>
+			<li>DMS_EquipmentHeavy</li>
+			<li>CE_TurretHeavyWeapons</li>
+		</researchPrerequisites>
+		<minifiedDef>MinifiedThing</minifiedDef>
+	</ThingDef>
+
 </Defs>
