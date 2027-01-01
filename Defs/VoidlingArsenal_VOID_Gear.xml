@@ -81,7 +81,15 @@
         <li>VOID_Gear</li>
         <li>IndustrialMilitaryAdvanced</li>
       </tags>
-      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_TR1_Rig</wornGraphicPath>
+      <renderNodeProperties>
+        <li>
+          <nodeClass>DMS.PawnRenderNode_ApparelUniform</nodeClass>
+          <workerClass>DMS.PawnRenderNodeWorker_ApparelUniform_Body</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <texPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_TR1_Rig_Uniform</texPath>
+          <baseLayer>34</baseLayer>
+        </li>
+      </renderNodeProperties>
     </apparel>
     <modExtensions>
       <li Class="CombatExtended.ApparelDefExtension">
@@ -139,7 +147,15 @@
         <li>VOID_Gear</li>
         <li>SpacerMilitary</li>
       </tags>
-      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_TR2_Harness</wornGraphicPath>
+      <renderNodeProperties>
+        <li>
+          <nodeClass>DMS.PawnRenderNode_ApparelUniform</nodeClass>
+          <workerClass>DMS.PawnRenderNodeWorker_ApparelUniform_Body</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <texPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_TR2_Harness_Uniform</texPath>
+          <baseLayer>34</baseLayer>
+        </li>
+      </renderNodeProperties>
     </apparel>
     <modExtensions>
       <li Class="CombatExtended.ApparelDefExtension">

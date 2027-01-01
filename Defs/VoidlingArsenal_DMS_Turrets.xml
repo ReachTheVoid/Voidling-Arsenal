@@ -680,23 +680,23 @@
 	<ThingDef ParentName="TurretMannedBuildableBase">
 		<defName>Voidling_Turret_Bastion</defName>
 		<label>VOID-76T Bastion (76.2mm Field Cannon)</label>
-		<description>Manned 2x2 VOID 76.2x385mmR heavy anti-armor field cannon emplacement on a reinforced heavy tripod ring. Features an armored gun shield, electro-optical fire control, and a 6-round cassette autoloader delivering rapid high-velocity AP, HEAT, APCR, HE, and EMP shells.</description>
+		<description>Manned 2x3 VOID 76.2x385mmR heavy anti-armor field cannon emplacement on a reinforced heavy gun carriage. Features an armored gun shield, electro-optical fire control, and a 6-round cassette autoloader delivering rapid high-velocity AP, HEAT, APCR, HE, and EMP shells.</description>
 		<constructionSkillPrerequisite>9</constructionSkillPrerequisite>
-		<size>(2,2)</size>
+		<size>(2,3)</size>
 		<rotatable>true</rotatable>
-		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
+		<interactionCellOffset>(0,0,-2)</interactionCellOffset>
 		<fillPercent>0.95</fillPercent>
 		<graphicData>
 			<texPath>Things/Building/Security/DMS_Turrets/DMS_Tripod_Heavy_base</texPath>
-			<drawSize>(2.85,2.85)</drawSize>
+			<drawSize>(2.6,3.4)</drawSize>
 			<shadowData>
-				<volume>(0.6,0.45,0.9)</volume>
+				<volume>(0.65,0.45,1.25)</volume>
 				<offset>(0,0,0)</offset>
 			</shadowData>
 		</graphicData>
 		<uiIconPath>Things/Building/Security/DMS_Turrets/DMS_76T_uiIcon</uiIconPath>
 		<statBases>
-			<MaxHitPoints>440</MaxHitPoints>
+			<MaxHitPoints>460</MaxHitPoints>
 			<WorkToBuild>58000</WorkToBuild>
 			<Mass>165</Mass>
 			<Bulk>160</Bulk>
@@ -711,7 +711,7 @@
 		</costList>
 		<building>
 			<turretGunDef>Voidling_Gun_Bastion</turretGunDef>
-			<turretTopDrawSize>3.65</turretTopDrawSize>
+			<turretTopDrawSize>4.0</turretTopDrawSize>
 			<ai_combatDangerous>true</ai_combatDangerous>
 			<turretBurstCooldownTime>2.4</turretBurstCooldownTime>
 		</building>
