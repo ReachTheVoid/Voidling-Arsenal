@@ -6,9 +6,13 @@
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
-	<description>A complete industrial-military VOID arsenal designed for Combat Extended and The Dead Man's Switch: 24 high-resolution 512x512 man-portable weapons (from .50 AE heavy pistol, 10mm PDW, and 12-gauge PDW-shotgun to 50mm break-action grenade cannon, 20mm/30mm anti-materiel cannons, and full 6mm &amp; 12mm railgun lineups) plus 4 manned heavy emplacements (40x102mm Shredder shotgun cannon, 30x173mm Rampart autocannon, 2x2 40x365mm Bofors Aegis-40, and 2x2 5-tube SPG-9 Salvo-5 rocket pod).
+	<modVersion>1.2.0</modVersion>
+	<description>A complete industrial-military VOID arsenal, power armor, carry gear, and heavy emplacement pack built natively for Combat Extended and The Dead Man's Switch (RimWorld 1.7):
 
-All weapons and emplacements are balanced directly against Combat Extended and DMS curves, feature full CE fire modes (Auto / Burst / Semi), bipods, optics, night-vision / stealth stats, and unlock through Precision Rifling + Military Equipment (plus Pulse-Charged Munitions for the 6mm railguns, and Heavy Turrets for emplacements).</description>
+- 24 Man-Portable Weapons (512x512 high-detail sprites): .50 AE heavy pistol, 10mm PDW, 9x39mm suppressed SMG, 12ga PDW &amp; auto-shotguns, 23mm drum shotgun, .277 Fury carbine, .50 BMG battle rifle &amp; HMG, .338 Norma LMG, 12.7mm/14.5mm/20mm/30mm anti-materiel cannons, full 6mm &amp; 12mm electromagnetic railgun lineups, 40mm rotary GL, 50mm break-action grenade cannon, and 84mm recoilless AT launcher.
+- 7 Manned Heavy Emplacements: 40x102mm Shredder shotgun cannon, 30x173mm Rampart autocannon, 2x2 40x365mm Bofors Aegis-40, 2x2 5-tube SPG-9 Salvo-5 rocket pod, 6mm Railgun HMG Maelstrom, 2x2 12mm Railgun Cannon Obelisk (3-round burst), and 2x3 76.2x385mmR Bastion anti-armor field cannon.
+- 4-Tier VOID Power Armor &amp; Helmets (8 pieces): T0 Specter light recon suit, T1 Vanguard tactical armor, T2 Juggernaut siege armor, and T3 Colossus super-heavy dreadnought armor.
+- 4 CE Tactical Carry Gear Pieces: VOID-TR1 Recon chest rig &amp; VOID-TR2 Heavy ammo harness (Webbing layer rendered cleanly above power armor), plus VOID-BP1 Assault rucksack &amp; VOID-BP2 Exo-comms pack (CE RadioPack).</description>
 	<modDependencies>
 		<li>
 			<packageId>Aoba.DeadManSwitch.Core</packageId>

@@ -560,6 +560,7 @@
 			<researchPrerequisites Inherit="False">
 				<li>PrecisionRifling</li>
 				<li>DMS_EquipmentElite</li>
+				<li>ChargedShot</li>
 			</researchPrerequisites>
 			<skillRequirements>
 				<Crafting>11</Crafting>
@@ -1825,6 +1826,7 @@
 			<researchPrerequisites Inherit="False">
 				<li>PrecisionRifling</li>
 				<li>DMS_EquipmentElite</li>
+				<li>ChargedShot</li>
 			</researchPrerequisites>
 			<skillRequirements>
 				<Crafting>12</Crafting>

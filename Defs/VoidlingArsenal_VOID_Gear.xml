@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ========================================================================
+       VOID Tactical Carry Gear — Rigs (Webbing) & Backpacks (Backpack)
+       Calibrated natively for Combat Extended 1.7 + DMS
+       ======================================================================== -->
+
+  <ThingDef Name="Voidling_VOID_GearBase" ParentName="ApparelCarryGearBase" Abstract="True">
+    <techLevel>Spacer</techLevel>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+        <li>FabricationBench</li>
+        <li>ElectricTailoringBench</li>
+      </recipeUsers>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <tradeTags>
+      <li>HiTechArmor</li>
+      <li>Clothing</li>
+    </tradeTags>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfDamaged>false</careIfDamaged>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+  </ThingDef>
+
+  <!-- 1. VOID-TR1 Recon Chest Rig (Webbing) -->
+  <ThingDef ParentName="Voidling_VOID_GearBase">
+    <defName>Voidling_Gear_TR_Recon</defName>
+    <label>VOID-TR1 Recon chest rig</label>
+    <description>Low-profile VOID olive-drab tactical chest rig fitted with three rapid-draw magazine pouches, an angled admin pouch, and a compact encrypted comms unit. Substantially accelerates reloading and sighting speed with minimal worn bulk.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_TR1_Rig</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>ComplexClothing</li>
+        <li>FlakArmor</li>
+      </researchPrerequisites>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <WorkToMake>9500</WorkToMake>
+      <Mass>1.6</Mass>
+      <Bulk>7.5</Bulk>
+      <WornBulk>3.0</WornBulk>
+      <EquipDelay>2.5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <CarryBulk>38</CarryBulk>
+      <ReloadSpeed>0.16</ReloadSpeed>
+      <AimingDelayFactor>-0.04</AimingDelayFactor>
+    </equippedStatOffsets>
+    <costList>
+      <Cloth>45</Cloth>
+      <Steel>25</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Webbing</li>
+      </layers>
+      <tags>
+        <li>VOID_Gear</li>
+        <li>IndustrialMilitaryAdvanced</li>
+      </tags>
+      <renderNodeProperties>
+        <li>
+          <nodeClass>DMS.PawnRenderNode_ApparelUniform</nodeClass>
+          <workerClass>DMS.PawnRenderNodeWorker_ApparelUniform_Body</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <texPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_TR1_Rig_Uniform</texPath>
+          <baseLayer>34</baseLayer>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <modExtensions>
+      <li Class="CombatExtended.ApparelDefExtension">
+        <isWebbing>true</isWebbing>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- 2. VOID-TR2 Heavy Ammo Harness (Webbing) -->
+  <ThingDef ParentName="Voidling_VOID_GearBase">
+    <defName>Voidling_Gear_TR_Heavy</defName>
+    <label>VOID-TR2 Heavy ammo harness</label>
+    <description>Reinforced heavy load-bearing chest-and-belt harness engineered for automatic riflemen and heavy weapon crews. Equipped with oversized belt-box pouches, 40mm grenade bandolier loops, and reinforced gunmetal shoulder yokes for massive ammunition capacity and rapid reloads.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_TR2_Harness</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>FlakArmor</li>
+        <li>DMS_EquipmentHeavy</li>
+      </researchPrerequisites>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>220</MaxHitPoints>
+      <WorkToMake>14500</WorkToMake>
+      <Mass>3.8</Mass>
+      <Bulk>13</Bulk>
+      <WornBulk>6.5</WornBulk>
+      <EquipDelay>3.8</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <CarryBulk>62</CarryBulk>
+      <CarryWeight>14</CarryWeight>
+      <ReloadSpeed>0.22</ReloadSpeed>
+      <Suppressability>-0.10</Suppressability>
+    </equippedStatOffsets>
+    <costList>
+      <Cloth>50</Cloth>
+      <Steel>45</Steel>
+      <Tungsteel>30</Tungsteel>
+      <ComponentStamped>3</ComponentStamped>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Webbing</li>
+      </layers>
+      <tags>
+        <li>VOID_Gear</li>
+        <li>SpacerMilitary</li>
+      </tags>
+      <renderNodeProperties>
+        <li>
+          <nodeClass>DMS.PawnRenderNode_ApparelUniform</nodeClass>
+          <workerClass>DMS.PawnRenderNodeWorker_ApparelUniform_Body</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <texPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_TR2_Harness_Uniform</texPath>
+          <baseLayer>34</baseLayer>
+        </li>
+      </renderNodeProperties>
+    </apparel>
+    <modExtensions>
+      <li Class="CombatExtended.ApparelDefExtension">
+        <isWebbing>true</isWebbing>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- 3. VOID-BP1 Assault Rucksack (Backpack) -->
+  <ThingDef ParentName="Voidling_VOID_GearBase">
+    <defName>Voidling_Gear_BP_Assault</defName>
+    <label>VOID-BP1 Assault rucksack</label>
+    <description>Rugged dark olive-drab VOID field assault pack with an internal aluminum support frame, modular compression straps, and reinforced weatherproof compartments for sustained combat operations.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_BP1_Pack</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>ComplexClothing</li>
+        <li>FlakArmor</li>
+      </researchPrerequisites>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>175</MaxHitPoints>
+      <WorkToMake>10500</WorkToMake>
+      <Mass>2.2</Mass>
+      <Bulk>5.5</Bulk>
+      <WornBulk>4.0</WornBulk>
+      <EquipDelay>2.5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <CarryBulk>45</CarryBulk>
+      <CarryWeight>10</CarryWeight>
+    </equippedStatOffsets>
+    <costList>
+      <Cloth>55</Cloth>
+      <Steel>35</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Backpack</li>
+      </layers>
+      <tags>
+        <li>VOID_Gear</li>
+        <li>IndustrialMilitaryAdvanced</li>
+      </tags>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_BP1_Pack</wornGraphicPath>
+      <wornGraphicData>
+        <renderUtilityAsPack>true</renderUtilityAsPack>
+        <east>
+          <offset>(0,-0.05)</offset>
+          <thin><offset>(0.2,0)</offset></thin>
+          <hulk><offset>(0.1,0)</offset></hulk>
+          <fat><offset>(0.04,0)</offset></fat>
+          <male><offset>(0.125,0)</offset></male>
+          <female><offset>(0.125,0)</offset></female>
+        </east>
+        <west>
+          <offset>(0,-0.05)</offset>
+          <thin><offset>(-0.2,0)</offset></thin>
+          <hulk><offset>(-0.1,0)</offset></hulk>
+          <fat><offset>(-0.04,0)</offset></fat>
+          <male><offset>(-0.125,0)</offset></male>
+          <female><offset>(-0.125,0)</offset></female>
+        </west>
+        <north>
+          <offset>(0,-0.1)</offset>
+          <thin><offset>(0,0)</offset></thin>
+          <hulk><offset>(0,-0.05)</offset></hulk>
+          <fat><offset>(0,-0.05)</offset></fat>
+        </north>
+        <male><scale>(1,1)</scale></male>
+        <female><scale>(1,1)</scale></female>
+        <thin><scale>(0.9,0.95)</scale></thin>
+        <hulk><scale>(1.25,1.25)</scale></hulk>
+        <fat><scale>(1.15,1.15)</scale></fat>
+      </wornGraphicData>
+    </apparel>
+    <modExtensions>
+      <li Class="CombatExtended.ApparelDefExtension">
+        <isBackpack>true</isBackpack>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- 4. VOID-BP2 Exo-Comms Pack (Backpack + CE RadioPack) -->
+  <ThingDef ParentName="Voidling_VOID_GearBase">
+    <defName>Voidling_Gear_BP_ExoComms</defName>
+    <label>VOID-BP2 Exo-comms pack</label>
+    <description>Servo-assisted VOID heavy logistics and encrypted tactical communications pack equipped with a whip antenna, high-capacity power cells, and load-distributing exo-struts. Functions as a Combat Extended artillery spotter radio pack while dramatically increasing carried weight and bulk.</description>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_BP2_Pack</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>DMS_EquipmentElite</li>
+        <li>MicroelectronicsBasics</li>
+      </researchPrerequisites>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <WorkToMake>21000</WorkToMake>
+      <Mass>6.5</Mass>
+      <Bulk>10</Bulk>
+      <WornBulk>6.0</WornBulk>
+      <EquipDelay>3.5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <CarryBulk>55</CarryBulk>
+      <CarryWeight>35</CarryWeight>
+    </equippedStatOffsets>
+    <costList>
+      <Steel>40</Steel>
+      <Tungsteel>35</Tungsteel>
+      <Plasteel>20</Plasteel>
+      <ComponentStamped>3</ComponentStamped>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <apparel>
+      <bodyPartGroups>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Backpack</li>
+      </layers>
+      <tags>
+        <li>VOID_Gear</li>
+        <li>SpacerMilitary</li>
+      </tags>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/VOID_Gear/VOID_BP2_Pack</wornGraphicPath>
+      <wornGraphicData>
+        <renderUtilityAsPack>true</renderUtilityAsPack>
+        <east>
+          <offset>(0,-0.05)</offset>
+          <thin><offset>(0.2,0)</offset></thin>
+          <hulk><offset>(0.1,0)</offset></hulk>
+          <fat><offset>(0.04,0)</offset></fat>
+          <male><offset>(0.125,0)</offset></male>
+          <female><offset>(0.125,0)</offset></female>
+        </east>
+        <west>
+          <offset>(0,-0.05)</offset>
+          <thin><offset>(-0.2,0)</offset></thin>
+          <hulk><offset>(-0.1,0)</offset></hulk>
+          <fat><offset>(-0.04,0)</offset></fat>
+          <male><offset>(-0.125,0)</offset></male>
+          <female><offset>(-0.125,0)</offset></female>
+        </west>
+        <north>
+          <offset>(0,-0.1)</offset>
+          <thin><offset>(0,0)</offset></thin>
+          <hulk><offset>(0,-0.05)</offset></hulk>
+          <fat><offset>(0,-0.05)</offset></fat>
+        </north>
+        <male><scale>(1,1)</scale></male>
+        <female><scale>(1,1)</scale></female>
+        <thin><scale>(0.9,0.95)</scale></thin>
+        <hulk><scale>(1.25,1.25)</scale></hulk>
+        <fat><scale>(1.15,1.15)</scale></fat>
+      </wornGraphicData>
+    </apparel>
+    <modExtensions>
+      <li Class="CombatExtended.ApparelDefExtension">
+        <isBackpack>true</isBackpack>
+        <isRadioPack>true</isRadioPack>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

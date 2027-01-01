@@ -421,4 +421,312 @@
 		<minifiedDef>MinifiedThing</minifiedDef>
 	</ThingDef>
 
+	<!-- ================================================================
+	     5. VOID-RG6T "Maelstrom" — 6mm Railgun Heavy Machine Gun Emplacement
+	     ================================================================ -->
+
+	<ThingDef ParentName="BaseTurretGun">
+		<defName>Voidling_Gun_Maelstrom</defName>
+		<label>VOID-RG6T Maelstrom</label>
+		<description>Mounted 6mm electromagnetic heavy machine gun with twin perforated cooling rails, side capacitor-fed 150-round sabot magazine, and V-shaped ballistic gun-shield. Unleashes blistering hypersonic bursts capable of shredding power-armored infantry and light mechanoids.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_RG6T_gun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<SightsEfficiency>1.55</SightsEfficiency>
+			<ShotSpread>0.03</ShotSpread>
+			<SwayFactor>1.35</SwayFactor>
+			<RangedWeapon_Cooldown>0.42</RangedWeapon_Cooldown>
+			<Mass>34</Mass>
+		</statBases>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.15</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_6mmRailgun_Sabot</defaultProjectile>
+				<warmupTime>1.25</warmupTime>
+				<range>84</range>
+				<ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+				<burstShotCount>12</burstShotCount>
+				<soundCast>Shot_ChargeBlaster</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>12</muzzleFlashScale>
+				<recoilPattern>Mounted</recoilPattern>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>150</magazineSize>
+				<reloadTime>7.8</reloadTime>
+				<ammoSet>AmmoSet_6mmRailgun</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aimedBurstShotCount>6</aimedBurstShotCount>
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aiAimMode>SuppressFire</aiAimMode>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="TurretMannedBuildableBase">
+		<defName>Voidling_Turret_Maelstrom</defName>
+		<label>VOID-RG6T Maelstrom (6mm Railgun HMG)</label>
+		<description>Manned VOID 6mm electromagnetic railgun HMG on an armored tripod mount. Fires dense 12-round hypersonic sabot bursts with exceptional armor penetration and low mounted recoil.</description>
+		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_Tripod_Heavy_base</texPath>
+			<drawSize>(2.1,2.1)</drawSize>
+			<shadowData>
+				<volume>(0.35,0.3,0.6)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/DMS_Turrets/DMS_RG6T_uiIcon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>260</MaxHitPoints>
+			<WorkToBuild>36000</WorkToBuild>
+			<Mass>58</Mass>
+			<Bulk>80</Bulk>
+			<NightVisionEfficiency>0.45</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>130</Steel>
+			<Tungsteel>80</Tungsteel>
+			<Plasteel>40</Plasteel>
+			<ComponentStamped>6</ComponentStamped>
+			<ComponentSpacer>3</ComponentSpacer>
+		</costList>
+		<building>
+			<turretGunDef>Voidling_Gun_Maelstrom</turretGunDef>
+			<turretTopDrawSize>2.45</turretTopDrawSize>
+			<ai_combatDangerous>true</ai_combatDangerous>
+			<turretBurstCooldownTime>0.42</turretBurstCooldownTime>
+		</building>
+		<designatorDropdown>Voidling_DMS_MannedTurrets</designatorDropdown>
+		<placeWorkers>
+			<li>PlaceWorker_TurretTop</li>
+			<li>PlaceWorker_ShowTurretRadius</li>
+		</placeWorkers>
+		<terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+		<researchPrerequisites>
+			<li>PrecisionRifling</li>
+			<li>DMS_EquipmentElite</li>
+			<li>CE_TurretHeavyWeapons</li>
+			<li>ChargedShot</li>
+		</researchPrerequisites>
+		<minifiedDef>MinifiedThing</minifiedDef>
+	</ThingDef>
+
+	<!-- ================================================================
+	     6. VOID-RG12T "Obelisk" — 12mm Heavy Railgun Autocannon Emplacement
+	     ================================================================ -->
+
+	<ThingDef ParentName="BaseTurretGun">
+		<defName>Voidling_Gun_Obelisk</defName>
+		<label>VOID-RG12T Obelisk</label>
+		<description>Heavy 12mm electromagnetic rail-cannon fitted with twin armored accelerator rails, high-voltage breech capacitor bank, rangefinder dome, and 24-round sabot feed rack. Fires devastating 3-round hypersonic tungsten bursts that punch clean through centipedes and heavy armor at extreme range.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_RG12T_gun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<SightsEfficiency>2.2</SightsEfficiency>
+			<ShotSpread>0.02</ShotSpread>
+			<SwayFactor>1.65</SwayFactor>
+			<RangedWeapon_Cooldown>1.15</RangedWeapon_Cooldown>
+			<Mass>62</Mass>
+		</statBases>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>1.65</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_12mmRailgun_Sabot</defaultProjectile>
+				<warmupTime>2.0</warmupTime>
+				<minRange>6</minRange>
+				<range>102</range>
+				<ticksBetweenBurstShots>16</ticksBetweenBurstShots>
+				<burstShotCount>3</burstShotCount>
+				<soundCast>ChargeLance_Fire</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>18</muzzleFlashScale>
+				<recoilPattern>Mounted</recoilPattern>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>24</magazineSize>
+				<reloadTime>9.2</reloadTime>
+				<ammoSet>AmmoSet_12mmRailgun</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aimedBurstShotCount>2</aimedBurstShotCount>
+				<aiUseBurstMode>TRUE</aiUseBurstMode>
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="TurretMannedBuildableBase">
+		<defName>Voidling_Turret_Obelisk</defName>
+		<label>VOID-RG12T Obelisk (12mm Railgun Cannon)</label>
+		<description>Manned 2x2 VOID 12mm electromagnetic railgun autocannon on a reinforced tripod ring. Delivers thunderous 3-round hypersonic armor-piercing bursts from a 24-round sabot rack to annihilate heavy mechanoids and fortified siege lines.</description>
+		<constructionSkillPrerequisite>9</constructionSkillPrerequisite>
+		<size>(2,2)</size>
+		<rotatable>true</rotatable>
+		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
+		<fillPercent>0.9</fillPercent>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_Tripod_Heavy_base</texPath>
+			<drawSize>(2.7,2.7)</drawSize>
+			<shadowData>
+				<volume>(0.55,0.4,0.85)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/DMS_Turrets/DMS_RG12T_uiIcon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>360</MaxHitPoints>
+			<WorkToBuild>52000</WorkToBuild>
+			<Mass>125</Mass>
+			<Bulk>135</Bulk>
+			<NightVisionEfficiency>0.65</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>180</Steel>
+			<Tungsteel>115</Tungsteel>
+			<Plasteel>55</Plasteel>
+			<ComponentStamped>8</ComponentStamped>
+			<ComponentSpacer>4</ComponentSpacer>
+		</costList>
+		<building>
+			<turretGunDef>Voidling_Gun_Obelisk</turretGunDef>
+			<turretTopDrawSize>3.45</turretTopDrawSize>
+			<ai_combatDangerous>true</ai_combatDangerous>
+			<turretBurstCooldownTime>1.15</turretBurstCooldownTime>
+		</building>
+		<designatorDropdown>Voidling_DMS_MannedTurrets</designatorDropdown>
+		<placeWorkers>
+			<li>PlaceWorker_TurretTop</li>
+			<li>PlaceWorker_ShowTurretRadius</li>
+		</placeWorkers>
+		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+		<researchPrerequisites>
+			<li>PrecisionRifling</li>
+			<li>DMS_EquipmentElite</li>
+			<li>CE_TurretHeavyWeapons</li>
+			<li>ChargedShot</li>
+		</researchPrerequisites>
+		<minifiedDef>MinifiedThing</minifiedDef>
+	</ThingDef>
+
+	<!-- ================================================================
+	     7. VOID-76T "Bastion" — 76.2x385mmR Heavy Anti-Armor Field Cannon
+	     ================================================================ -->
+
+	<ThingDef ParentName="BaseTurretGun">
+		<defName>Voidling_Gun_Bastion</defName>
+		<label>VOID-76T Bastion</label>
+		<description>Heavy 76.2x385mmR rifled anti-armor field cannon fitted with a double-baffle muzzle brake, bore evacuator, twin hydraulic recoil cylinders, armored cheek shield, electro-optical rangefinder, and a 6-round rotary cassette autoloader. Fires devastating AP, APCR, HEAT, HE, and EMP cannon shells capable of cracking the heaviest mechanoids and fortifications.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_76T_gun</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<SightsEfficiency>2.10</SightsEfficiency>
+			<ShotSpread>0.03</ShotSpread>
+			<SwayFactor>1.55</SwayFactor>
+			<RangedWeapon_Cooldown>2.4</RangedWeapon_Cooldown>
+			<Mass>95</Mass>
+		</statBases>
+		<verbs>
+			<li Class="CombatExtended.VerbPropertiesCE">
+				<recoilAmount>2.4</recoilAmount>
+				<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_762x385mmRCannonShell_AP</defaultProjectile>
+				<warmupTime>2.3</warmupTime>
+				<minRange>8</minRange>
+				<range>96</range>
+				<soundCast>120mm</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>20</muzzleFlashScale>
+				<recoilPattern>Mounted</recoilPattern>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CombatExtended.CompProperties_AmmoUser">
+				<magazineSize>6</magazineSize>
+				<reloadTime>10.5</reloadTime>
+				<ammoSet>AmmoSet_762x385mmRCannonShell</ammoSet>
+			</li>
+			<li Class="CombatExtended.CompProperties_FireModes">
+				<aiAimMode>AimedShot</aiAimMode>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="TurretMannedBuildableBase">
+		<defName>Voidling_Turret_Bastion</defName>
+		<label>VOID-76T Bastion (76.2mm Field Cannon)</label>
+		<description>Manned 2x3 VOID 76.2x385mmR heavy anti-armor field cannon emplacement on a reinforced heavy gun carriage. Features an armored gun shield, electro-optical fire control, and a 6-round cassette autoloader delivering rapid high-velocity AP, HEAT, APCR, HE, and EMP shells.</description>
+		<constructionSkillPrerequisite>9</constructionSkillPrerequisite>
+		<size>(2,3)</size>
+		<rotatable>true</rotatable>
+		<interactionCellOffset>(0,0,-2)</interactionCellOffset>
+		<fillPercent>0.95</fillPercent>
+		<graphicData>
+			<texPath>Things/Building/Security/DMS_Turrets/DMS_Tripod_Heavy_base</texPath>
+			<drawSize>(2.6,3.4)</drawSize>
+			<shadowData>
+				<volume>(0.65,0.45,1.25)</volume>
+				<offset>(0,0,0)</offset>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/DMS_Turrets/DMS_76T_uiIcon</uiIconPath>
+		<statBases>
+			<MaxHitPoints>460</MaxHitPoints>
+			<WorkToBuild>58000</WorkToBuild>
+			<Mass>165</Mass>
+			<Bulk>160</Bulk>
+			<NightVisionEfficiency>0.55</NightVisionEfficiency>
+		</statBases>
+		<costList>
+			<Steel>240</Steel>
+			<Tungsteel>120</Tungsteel>
+			<Plasteel>40</Plasteel>
+			<ComponentStamped>8</ComponentStamped>
+			<ComponentIndustrial>6</ComponentIndustrial>
+		</costList>
+		<building>
+			<turretGunDef>Voidling_Gun_Bastion</turretGunDef>
+			<turretTopDrawSize>4.0</turretTopDrawSize>
+			<ai_combatDangerous>true</ai_combatDangerous>
+			<turretBurstCooldownTime>2.4</turretBurstCooldownTime>
+		</building>
+		<designatorDropdown>Voidling_DMS_MannedTurrets</designatorDropdown>
+		<placeWorkers>
+			<li>PlaceWorker_TurretTop</li>
+			<li>PlaceWorker_ShowTurretRadius</li>
+		</placeWorkers>
+		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+		<researchPrerequisites>
+			<li>PrecisionRifling</li>
+			<li>DMS_EquipmentHeavy</li>
+			<li>CE_TurretHeavyWeapons</li>
+		</researchPrerequisites>
+		<minifiedDef>MinifiedThing</minifiedDef>
+	</ThingDef>
+
 </Defs>
